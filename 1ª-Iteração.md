@@ -1,10 +1,13 @@
 ###1ª Iteração
 
 ## 1. Introdução
-Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da primeira iteração do SisGP. Nessa iteração, será desenvolvido as regras de negócio, o modelo de domínio, contratos de operação, diagrama de classe, o diagrama de sequência e desenvolvido o caso de uso manter projeto, manter atividade.
+
+Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da primeira iteração do projeto capGama. Nessa iteração, será desenvolvido as documento de visão, regras de negócio, o modelo de domínio, contratos de operação, diagrama de classe, o diagrama de sequência e desenvolvimento do caso de uso Login de usuário.
 
 ## 2. Plano da iteração
+
 Nessa seção estão organizados o processo de execução das tarefas dessa iteração.
+
 ### 2.1 Atividades da iteração
 * **Regras de negócio:**  Esse documento especifica leis e regulamentos impostos ao negócio[1].
 
@@ -13,6 +16,8 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 * **Diagrama de classe:** Contém um conjunto de elementos do modelo estáticos(como classes e pacotes), seu conteúdo e relacionamentos.[3]
 
 * **Diagrama de sequência:** Descreve a interação entre objetos, organizados em ordem cronológica.[4]
+
+* **Documento de visão:** Apresenta visão geral do sistema para alinhar todos os steakholders.
 
 * **Implementação do caso de uso manter projeto:** O caso de uso manter projeto consiste no cadastro, exclusão, e alteração de um projeto no sistema.
 
