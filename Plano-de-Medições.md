@@ -1,6 +1,9 @@
 #Plano de Medições
 
 ## 1. Matriz de Rastreabilidade
+
+![Matriz de Rastreabilidade Top-Down](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/matrizRastreabilidade_topDown.png)
+
 Baseado na visão Top-Down de objetivos, questões e métricas, para conseguir atingir o caminho para a definição e interpretação, uma matriz de rastreabilidade vertical e horizontal foi criada. 
 Os objetivos são os primeiros elementos da matriz representados pela letra "O" em maiúsculo, as questões definidas são os segundos elementos da matriz representados pela letra "Q" em maiúsculo, e as métricas são os terceiros e últimos elementos representados pela letra "M" em maiúsculo.
 
@@ -8,9 +11,10 @@ Os objetivos são os primeiros elementos da matriz representados pela letra "O" 
 A coleta e análise de métricas relacionadas ao projeto DeMans tem como objetivo garantir o sucesso da aplicação e da entrega.
 
 ### 2.1 Garantir qualidade de código
+![Abstraction sheet O1](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/AbstractionSheet_medicao_O1.JPG)
 
 ### 2.2 Garantir a completude do escopo
-
+![Abstraction sheet O2](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/AbstractionSheet_medicao_O2.JPG)
 
 ## 3. Questões
 As questões, derivadas dos objetivos, são perguntas que atendem as necessidades dos objetivos por informação. A partir das respostas dessas perguntas e da analise das mesmas os objetivos podem ser alcançados. 
@@ -32,14 +36,17 @@ Medida é a quantificação de dados em um padrão e qualidade aceitáveis (exat
 ### 4.4 Duração do Projeto
 ### 4.5 Casos de Uso feitos
 
+Através da definição das métricas do projeto, tem-se a seguinte matriz de rastreabilidade:
+![Matriz Rastreabilidade de Medição (O1)](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/matrizRastreabilidadeMedicao_O1.JPG)
+
+
 ## 5. Indicadores
 
 
 ## 6. Referências
-[1] **Diretrizes: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_brule.htm>. Acesso em 07 setembro 2015.
 
-[2] **Detalhamento do Fluxo de Trabalho: Desenvolver um modelo de domínio**. Disponível em: http://www.wthreex.com/rup/process/workflow/busmodel/wfs_dm.htm>. Acesso em 07 setembro 2015.
+[1] ** Conceitos de Programação: Complexidade Ciclomática. Disponível em: http://www.luizcamargo.com.br/arquivos/EstimativaPorPontosDeCasosDeUso.pdf. Acesso em: 20/04/2016.
 
-[3] **Diretrizes: Diagrama de Classe**. Disponívem em: <http://www.wthreex.com/rup/process/modguide/md_clsdm.htm>. Acesso em 07 setembro 2015.
+[2] ** BORGES, E. Um modelo de medição para processos de desenvolvimento de software. Departamento de Ciência da Computação do Instituto de Ciências Exatas da Universidade Federal de Minas Gerais. Belo Horizonte, 2003.
 
-[4] **Diretrizes: Diagrama de Sequência**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_seqdm.htm>. Acesso em 07 setembro 2015.
+[3] ** MARIA, J. Roteiro para elaborar métricas no processo de desenvolvimento de software utilizando métodos DMAIC e GQM. Universidade Feevale. Novo Hamburgo - Rio Grande do Sul, 2010.
