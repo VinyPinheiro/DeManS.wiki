@@ -6,3 +6,4 @@
 * [Documento de Caso de Uso](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso)
 * [Glossário](https://github.com/VinyPinheiro/CapGama/wiki/Gloss%C3%A1rio)
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
+* [Modelo de Domínio](https://github.com/VinyPinheiro/CapGama/wiki/Modelo-de-dominio)
