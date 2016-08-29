@@ -1,5 +1,7 @@
 # CapGama
 
+![Brasão Demolay](http://4.bp.blogspot.com/_VROIn3Uert4/TSYH-BXdqmI/AAAAAAAAALM/y0Sa2tyNJL0/s320/brasao-demolay1.jpg)
+
 A ordem DeMolay é uma ordem discreta de princípios filantrópicos, juvenis e franternais para jovens de 12  à 21 anos incompletos do sexo masculino. Foi iniciada em 1919 em de Kansas City, Texas. É uma ordem mantida e financiada pela maçonaria. Seu fundador foi o maçom Frank Sherman Land. 
 
 A ordem é inspirada na vida do último grão mestre da ordem dos templários, Jacques DeMolay, que em sua vida deu-nos exemplos de lealdade, tolerância, companheirismo, fraternidade, entre outros.
