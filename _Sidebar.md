@@ -7,6 +7,7 @@
 * [Glossário](https://github.com/VinyPinheiro/CapGama/wiki/Gloss%C3%A1rio)
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
 * [Modelo de Domínio](https://github.com/VinyPinheiro/CapGama/wiki/Modelo-de-dominio)
+* [Diagrama de Sequência do sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 
 ###Documentos de Projeto
 * [Folha de Estilo](https://github.com/VinyPinheiro/CapGama/wiki/Project-Code-Convention)
