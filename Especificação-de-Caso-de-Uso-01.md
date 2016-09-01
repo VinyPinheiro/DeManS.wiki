@@ -1,5 +1,5 @@
 # Especificação de Caso de Uso
-## UC02 - Cadastrar Membro
+## UC01 - Cadastrar Membro
 
 ***
 ### Descrição:
