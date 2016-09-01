@@ -10,4 +10,4 @@
 * [Diagrama de Sequência do sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 
 ###Documentos de Projeto
-* [Folha de Estilo](https://github.com/VinyPinheiro/CapGama/wiki/Project-Code-Convention)
+* [Folha de Estilo](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
