@@ -1,8 +1,8 @@
 ##LISTA E PRIORIZAÇÃO DE CASOS DE USO
 
-UC01 - Fazer Login
+UC01 - Cadastrar usuário
 
-UC02 - Cadastrar usuário
+UC02 - Fazer Login
 
 UC03 - Administrar membro
 
