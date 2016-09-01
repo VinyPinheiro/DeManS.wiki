@@ -20,6 +20,10 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Priorização dos casos de uso**
 
+* **Regras de negócio**
+
+* **Plano teste*
+
 * **Especificação de caso de uso**
 
 * [**Convenção de código**](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
