@@ -1,6 +1,6 @@
 **Índice**
 
-1. [Nome de Arquivos](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#1-naming-files)
+1. [Nome de Arquivos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#1-naming-files)
 2. [Classes](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#2-classes)
 3. [Métodos](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#3-methods)
 4. [Atributos/Variáveis](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#4-attributesvariables)
@@ -24,7 +24,7 @@
 # **1. Nome dos arquivos**
 
   Todo o conteúdo do arquivo de projeto deve ser nomeado em Inglês. O nome dos arquivos em Java devem ter o mesmo nome da classe. Java estabelece uma ordem que deve ser usado no arquivo:
-* [Comentário Inicial de Arquivo] (https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
+* [Comentário Inicial de Arquivo] (https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-file-initial-comment)
 * Pacote
 * Importações
 * Classe E é métodos.
@@ -140,19 +140,19 @@ Exemplo:
         ...
 }
 ```
-# **4. Attributes/Variables**
+# **4. Atributos/Variáveis**
 
-The attributes must follow this formatting standard:
+Os atributos devem seguir esse padrão de formatação:
 
-* Only one declaration in each line.
-* The names must follow the standard lowerCamelCase.
-* They can't be abbreviated.
-* They can't have special characters.
-* For constant names with two names, they need to be separated with the underscore and be written all with capital letters.
-* Global variables should not be used, but if it must then it shall follow the java pattern: NAME_NAME
-* Contantes should also follow the pattern: NAME_NAME
+* Apenas uma declaração em cada linha.
+* Os nomes devem seguir o padrão lowerCamelCase.
+* Eles não podem ser abreviados.
+* Eles não podem conter caracteres especiais.
+* Para os nomes constantes com dois nomes, eles precisam ser separados com o sublinhado e ser escrito todo em letras maiúsculas.
+* O uso variáveis globais não é recomendável, mas se utilizada, deve seguir o padrão java: NAME_NAME
+* Contantes também deve seguir o padrão: NAME_NAME
 
-Example of variables:
+Examplo de variáveis:
 ```java
 public class Stablishment {
     
@@ -170,7 +170,7 @@ public class Stablishment {
 }
 ```
 
-Global variables examples:
+Exemplos de variáveis globais:
 ```java
 public class HospitalAdapter extends ArrayAdapter<Hospital> {
     ...
@@ -185,18 +185,18 @@ public class HospitalAdapter extends ArrayAdapter<Hospital> {
 ```
 
 
-# **5. Line length**
+# **5. Tamanho da Linha**
 
-Avoid lines longer than 80 characters. When a statement won't fill in a single line, it may be necessary to break it.
+Evite linhas de mais de 80 caracteres. Quando uma instrução não vai preencher uma única linha, pode ser necessário para quebrá-lo.
 
-# **6. Comments**
-Comments should be used only when talking about context. The code should be self explanatory. Except in the beginning of classes and public methods, in which must be used java doc docummentation comments.
+# **6. Comentários**
+Os comentários devem ser utilizados apenas quando se fala de contexto. O código deve ser auto-explicativo. Exceto no início de classes e métodos públicos, em que deve ser utilizado comentários para documentação Javadoc.
 
-The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
-### **6.1 Method Comments**
-To document a public method, you must use the type '/** & */, and to start typing there must be a space. The comments also should include the tags @param for the parameters, @returns for the return value and @throws to explain the exception that the method throws. 
+Os comentários devem ser inicializados com letra maiúscula. Na sua extremidade, deve ser adicionar um '.' (Ponto) para indicar a sua extremidade.
+### **6.1 Comentário de Métodos**
+Para documentar um método público, você deve usar o tipo de '/ ** e * /, e para começar a digitar deve haver um espaço. Os comentários também devem incluir as etiquetas: @param  para os parâmetros, @returns para o valor de retorno e @throws para explicar a exceção de que o método lança.
 
-Example of Class comment:
+Exemplo de Comentário de Método:
 ```java
    /**
      * Save or update rate from user on server database.
@@ -237,10 +237,10 @@ Example of Class comment:
     }
 ```
 
-### **6.2 Single Line/Multiple Lines Comments**
-For single line comments, we use `//`. The `//` can be used inside methods, inside classes, and for short declaration comment.
+### **6.2 Comentários Linha Simples/Linhas Múltiplas**
+Para comentários de linha única, usamos `` //. O `` // pode ser usada dentro de métodos, aulas de dentro, e para breve comentário declaração.
 
-Example of single line comment:
+Exemplo de comentário de uma linha:
 ```java
     public void requestRating() throws ConnectionErrorException {
         // Correct way.
@@ -256,9 +256,9 @@ Example of single line comment:
 
 _The `/*...*/` single line comment is used only in `if-else` statements to show which one don't have an action._
 
-If technical comments exceed one line they must be changed from '//' to /* & */, jumping a line to start and a line to finish.
+Se os comentários técnicos ultrapassarem uma linha, deve ser alterada de '//' para / * & * /, pulando uma linha para iniciar e uma linha para terminar.
 
-Example of multiple lines comment:
+Exemplo de comentário com várias linhas:
 ```java
         /* 
          * Return the unique instance of DrugstoreController active in the project, in order to
@@ -268,8 +268,8 @@ Example of multiple lines comment:
     }
 ```
 
-### **6.3 Statement Comments**
-When `if` / `else` statement have no action, leave a commentary like this.
+### **6.3 Declaração de Comentários**
+Quando a declaração `if`/else` tem nenhuma ação, deixe um comentário como este:
 
 Example 1:
 ```java
@@ -289,8 +289,8 @@ if (drugstoreController.getAllDrugstores().size()>0 &&
 }
 ```
 
-### **6.4 File Initial Comment**
-All source files should begin with a c-style comment that contains the file name, file extension, and a brief description of the purpose of the program with two sentences max. The comment syntax should beggin with thirty * and end with * following the exemple:
+### **6.4 Comentário Inicial de Arquivo**
+Todos os arquivos de origem deve começar com um comentário c-estilo que contém o nome do arquivo, extensão de arquivo, e uma breve descrição da finalidade do programa com duas frases max. A sintaxe comentário deve implorando com trinta * e terminam com * seguindo o exemple:
 
 ```java
 /*****************************
