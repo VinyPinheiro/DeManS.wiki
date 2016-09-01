@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto capGama. Nessa iteração, será desenvolvido as documento de visão, o modelo de domínio, diagrama de classe, o diagrama de sequência, especificação de caso de uso dessa interação e desenvolvimento do caso Login de usuário e administrar membro.
+Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto capGama.
 
 ## 2. Plano da iteração
 
@@ -10,7 +10,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 ### 2.1 Atividades da iteração
 
-* **Modelo de domínio**
+* [**Modelo de Domínio**](https://github.com/VinyPinheiro/CapGama/wiki/Modelo-de-dominio)
 
 * **Diagrama de classe** 
 
@@ -26,7 +26,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * [**Plano de medição**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
 
-### 2.2 Gráfico de Gantt e Cronograma
+* [**Glossário**](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio)
+
+### 2.2 Cronograma
 
 ----
 
