@@ -1,11 +1,11 @@
-**Table of Contents**
+**Índice**
 
-1. [Naming Files](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#1-naming-files)
+1. [Nome de Arquivos](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#1-naming-files)
 2. [Classes](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#2-classes)
-3. [Methods](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#3-methods)
-4. [Attributes/Variables](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#4-attributesvariables)
-5. [Line Length](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#5-line-length)
-6. [Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#6-comments)
+3. [Métodos](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#3-methods)
+4. [Atributos/Variáveis](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#4-attributesvariables)
+5. [Tamanho de linha](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#5-line-length)
+6. [Comentários](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#6-comments)
     * [6.1. Method Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#61-method-comments)
     * [6.2. Single Line/Multiple Lines Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#62-single-linemultiple-lines-comments)
     * [6.3. Statement Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments)
@@ -21,13 +21,13 @@
 10. [Asserts](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#10-asserts)
 11. [A Very Brief Example](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#11-a-very-brief-example)
 
-# **1. Naming Files**
+# **1. Nome dos arquivos**
 
-  All the project file's content must be named in English. The name of the files in Java must have the same name of the Class. Java establishes an order that must be used in the file:
-* [File Initial Comment](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
-* Package
-* Imports
-* Class and it's methods.
+  Todo o conteúdo do arquivo de projeto deve ser nomeado em Inglês. O nome dos arquivos em Java devem ter o mesmo nome da classe. Java estabelece uma ordem que deve ser usado no arquivo:
+* [Comentário Inicial de Arquivo] (https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
+* Pacote
+* Importações
+* Classe E é métodos.
 
 Example:
 
@@ -72,34 +72,25 @@ public class HospitalAdapter extends ArrayAdapter<Hospital>   {
 ```
 
 # **2. Classes**
+  O nome das classe deve começar com letra maiúscula no singular, e não deve ser abreviado. As seguintes regras devem ser seguidas:
 
-  The name of the classes must begin with capital letter in the singular, and must not be abbreviated. The following rules must be followed:
+* Classes públicas devem aparecer primeiro na classe. Privado deve ser passado.
+* Os nomes compostos devem seguir o UpperCamelCase padrão, onde cada palavra começa com uma letra maiúscula ** **.
+* O nome não deve ter quaisquer outros caracteres diferentes das letras do alfabeto latino.
 
-* Public classes must appear first in the class. Private should be last.
-* Names made by multiple letters must follow the standard UpperCamelCase, where each word will begin with a **capital letter**. 
-* The name must not have any characters other than the letter of the alphabet. 
-
-The functional order of the components of the class are:
-
-* Constants
-* Attributes of the class
-* Attributes of the instance
-* Constructors
-* Main methods
-* Helper methods
+A ordem dos componentes funcionais da classe são:
+* Constantes
+* Atributos da classe
+* Atributos da instância
+* Construtores
+* Principais métodos
+* Métodos auxiliares
 
 Example:
 
 ```java
 public class Stablishment {
-    private String latitude = "";
-    private String longitude = "";
-    private String type = "";
-    private String telephone = "";
     private String name = "";
-    private String city = "";
-    private String address = "";
-    private String state = "";
     private float rate = 0;
     private String id;
     private float distance = 0;
@@ -121,14 +112,14 @@ public class Stablishment {
 }
 ```
 
-# **3. Methods**
+# **3. Métodos**
 
-  All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter. 
+  Todos os métodos terão seus parâmetros iniciais e finais sem um espaço entre a abertura e o fechamento de parênteses. Cada parâmetro adicional terá uma vírgula no final da sequência e um '' (espaço) para o início do novo parâmetro.
 
-* Methods must be named in lowerCammelCase.
-* Methods needs a verb to describe the action he execute. 
+* Métodos deve ser nomeado em lowerCammelCase.
+* Métodos precisam de um verbo para descrever a ação que ele executa.
 
-Example:
+Exampl0:
 
 ```java
 public void onStatusChanged(String provider, int status, Bundle extras) {
@@ -136,14 +127,14 @@ public void onStatusChanged(String provider, int status, Bundle extras) {
 }
 
 ```
-  Error messages must start with upper case and finish with finish dot. follow the pattern:
+  Mensagens de erro devem começar com maiúscula e terminar com um ponto final. Siga o padrão:
 ```java
 msgNeutralBuilder.setTitle("Falha na Conexão").setMessage("Não foi possível baixar os dados do servidor.");        
 ```
 
-Also parameters that are not modified during execution of method should be constant and defined "final" following the rules for constant declaration: NAME_NAME
+Parâmetros que não são modificados durante a execução do método devem ser declarados constantes e definido "final" seguindo as regras de declaração constante: NAME_NAME
 
-Exemple:
+Exemplo:
 ```java
     public String updateRate(final int RATE, String ANDROID_ID, String HOSPITAL_ID){
         ...
