@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto capGama.
+Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto capGama. **Esta interação compreende o intervalo: 15/08/2016 - 02/09/2016.** 
 
 ## 2. Plano da iteração
 
@@ -18,15 +18,21 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Documento de visão**
 
+* **Priorização dos casos de uso**
+
 * **Especificação de caso de uso**
 
-* **Implementação do caso de uso Login**
+* [**Convenção de código**](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
 
-* **Implementação do caso de uso Administrar membro**
+* [**Plano de gerência e configuração**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
 * [**Plano de medição**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
 
 * [**Glossário**](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio)
+
+* **Implementação do caso de uso Login**
+
+* **Implementação do caso de uso Cadastrar membro**
 
 ### 2.2 Cronograma
 
@@ -44,20 +50,26 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 **Iolane Andrade** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 ## 4. Casos de Uso
----
+
+* **Login**
+
+* **Cadastrar membro**
 
 ## 5. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
 
-* Cumprir todas as atividades do cronograma
+* Cumprir todas as atividades do cronograma.
 
-* Aprovação dos artefatos por toda a equipe
-??
+* Aprovação dos artefatos por toda a equipe.
+
+* Casos de uso desenvolvidos e testados.
 
 ## 6. Planejamento da próxima iteração
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-??
+* Documento de arquitetura
+* Desenvolvimento dos proximos casos de [uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
 
 ## 7. Referências
+
