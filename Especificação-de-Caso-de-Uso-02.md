@@ -56,7 +56,7 @@ Fluxo alternativo 2[FA2]:
 * [M2].
 
 Fluxo alternativo 3[FA3]:
-* Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”;
+* Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M3].
