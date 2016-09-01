@@ -9,5 +9,9 @@
 * [Modelo de Domínio](https://github.com/VinyPinheiro/CapGama/wiki/Modelo-de-dominio)
 * [Diagrama de Sequência do sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 
+### Especificação de Caso de Uso
+* [UC01](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+* [UC02](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
+
 ###Documentos de Projeto
 * [Folha de Estilo](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
