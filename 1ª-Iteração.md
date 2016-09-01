@@ -69,7 +69,7 @@ Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
 * Documento de arquitetura
-* Desenvolvimento dos proximos casos de [uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
+* Desenvolvimento dos proximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
 
 ## 7. Referências
 
