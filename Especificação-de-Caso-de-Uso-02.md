@@ -16,7 +16,7 @@ Abrir a janela inicial do sistema.
 
 ### Regra de Negócio (Campos e Validação):
 
-| **Campo** | **Tipo** | **Obrigatoriedade** | **Valor** |
+| **Campo** | **Tipo** | **Obrigatoriedade[RN1]** | **Valor** |
 |---|---|---|---|
 |ID|Inteiro|Sim||
 |Nome|String (100 caracteres)|Sim|||
@@ -35,7 +35,34 @@ Abrir a janela inicial do sistema.
 |Grau|SelectBox|Não|Iniciático ou Demolay ou -----|
 |Situação|SelectBox|Sim|Demolay Ativo ou Sênior Demolay ou Demoley Irregular ou Demolay Inativo ou Maçom|
 
+[RN2] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@). 
+
+[RN3] A senha e a confirmação de senha devem ser iguais.
+
 ### Fluxo Principal:
 * Preencher todos os campos obrigatórios;
 * Clicar em enviar.
 
+### Fluxo Alternativo
+* Fluxo alternativo 1[FA1]:
+* Não preencher algum campo obrigatório[RN1];
+* Clicar em enviar;
+* [M1].
+
+Fluxo alternativo 2[FA2]:
+* Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
+* Preencher os demais campos corretamente;
+* Clicar em enviar;
+* [M2].
+
+Fluxo alternativo 3[FA3]:
+* Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”;
+* Preencher os demais campos corretamente;
+* Clicar em enviar;
+* [M3].
+
+###Mensagem: 
+
+* [M1] Preencha os campos obrigatórios.
+* [M2] Senha muito fraca.
+* [M3] Senhas diferem.
