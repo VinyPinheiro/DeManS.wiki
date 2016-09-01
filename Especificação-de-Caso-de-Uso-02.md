@@ -12,7 +12,7 @@ CC
 Não há
 
 ### Pós-Condição:
-Abrir a janela inicial do sistema.
+Abrir a tela de login.
 
 ### Regra de Negócio (Campos e Validação):
 
@@ -41,7 +41,8 @@ Abrir a janela inicial do sistema.
 
 ### Fluxo Principal:
 * Preencher todos os campos obrigatórios;
-* Clicar em enviar.
+* Clicar em enviar;
+* [M4]
 
 ### Fluxo Alternativo
 * Fluxo alternativo 1[FA1]:
@@ -66,3 +67,4 @@ Fluxo alternativo 3[FA3]:
 * [M1] Preencha os campos obrigatórios.
 * [M2] Senha muito fraca.
 * [M3] Senhas diferem.
+* [M4] Cadastro enviado para para aprovação
