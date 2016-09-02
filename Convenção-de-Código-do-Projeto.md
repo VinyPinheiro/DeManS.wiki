@@ -19,7 +19,7 @@
 8. [Teste](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#8-teste)
 9. [Exceções](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#9-exce%C3%A7%C3%B5esexceptions)
 10. [Asserts](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#10-assertivasasserts)
-11. [Um Breve Exemplo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#11-um-breve-exemplo
+11. [Um Breve Exemplo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#11-um-breve-exemplo)
 
 # **1. Nome dos arquivos**
 
