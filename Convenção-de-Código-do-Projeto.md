@@ -4,27 +4,27 @@
 2. [Classes](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#2-classes)
 3. [Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#3-métodos)
 4. [Atributos/Variáveis](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#4-atributosvariáveis)
-5. [Tamanho de linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#5-tamanho-de-linha)
-6. [Comentários](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#6-comentários)
-    * [6.1. Comentários de Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#61-comentários-de-métodos)
-    * [6.2. Comentários de Linha Simples/Linhas Múltiplas](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#62-comentários-de-linha-simples--linhas-múltiplas)
-    * [6.3. Statement Comments](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments)
-    * [6.4. Comentário Inicial de Arquivo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-comentário-inicial-de-arquivo)
-7. [Chaves & Indentação](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#7-chaves--indentação)
+5. [Tamanho de linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#5-tamanho-da-linha)
+6. [Comentários](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#6-coment%C3%A1rios)
+    * [6.1. Comentários de Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#61-coment%C3%A1rio-de-m%C3%A9todos)
+    * [6.2. Comentários de Linha Simples/Linhas Múltiplas](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#62-coment%C3%A1rios-linha-simpleslinhas-m%C3%BAltiplas)
+    * [6.3. Declaração de Comentários](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-declara%C3%A7%C3%A3o-de-coment%C3%A1rios)
+    * [6.4. Comentário Inicial de Arquivo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-coment%C3%A1rio-inicial-de-arquivo)
+7. [Chaves & Indentação](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#7-chaves--indenta%C3%A7%C3%A3o)
     * [7.1. Regras Gerais](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#71-regras-gerais)
     * [7.2. Linhas em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#72-linhas-em-branco)
-    * [7.3. Espaços em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#73-espaços-em-branco)
-    * [7.4. Quebra de Linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#74-quebra-de-linhas)
-    * [7.5. Anotações](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#75-anotaçõesannotations)
+    * [7.3. Espaços em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#73-espa%C3%A7os-em-branco)
+    * [7.4. Quebra de Linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#74-quebra-de-linha)
+    * [7.5. Anotações/Annotations](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#75-anota%C3%A7%C3%B5esannotations)
 8. [Teste](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#8-teste)
-9. [Exceções](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#9-exceçãoexceptions)
+9. [Exceções](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#9-exce%C3%A7%C3%B5esexceptions)
 10. [Asserts](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#10-assertivasasserts)
 11. [Um Breve Exemplo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#11-um-breve-exemplo
 
 # **1. Nome dos arquivos**
 
   Todo o conteúdo do arquivo de projeto deve ser nomeado em Inglês. O nome dos arquivos em Java devem ter o mesmo nome da classe. Java estabelece uma ordem que deve ser usado no arquivo:
-* [Comentário Inicial de Arquivo] (https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-file-initial-comment)
+* [Comentário Inicial de Arquivo] (https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-coment%C3%A1rio-inicial-de-arquivo)
 * Pacote
 * Importações
 * Classe E é métodos.
@@ -419,7 +419,7 @@ Anotações deve ser escrito em linha anterior, ver amostras:
 ```
 Esse tipo de regra deve ser aderida a qualquer tipo de anotação presente no código.
 
-# **8. Test**
+# **8. Teste**
 O nome das classes de teste devem ser iniciados pela palavra "Test" seguido do nome da classe testada.
 ```java
    TestHospitalDao.java
