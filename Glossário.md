@@ -20,11 +20,11 @@
 ## Cargos no Capítulo
 ||Sigla|Termo|Significado|
 |---|---|---|---|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|MC|Mestre Conselheiro||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|1C|Primeiro Conselheiro||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|2C|Segundo Conselheiro||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|1D|Primeiro Diácono||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|2D|Segundo Diácono||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|1M|Primeiro Mordomo|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|2M|Segundo Mordomo||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|MC|Mestre Conselheiro|Representante maior de um Capítulo, dentro e fora da Ordem Demolay, ocupa a mesma posição de um presidente em qualquer outra organização.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|1C|Primeiro Conselheiro|Auxiliar do Mestre Conselheiro. Deve ser capaz de assumir os deveres e responsabilidades do Mestre Conselheiro.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|2C|Segundo Conselheiro|O Segundo Conselheiro tem o dever de treinar os novos iniciados em coisas básicas da ritualística sobre a Ordem DeMolay. |
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|1D|Primeiro Diácono| Responsável pela manutenção de materiais, preparação e organização da Sala Capitular para reuniões.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|2D|Segundo Diácono|Responsável pela manutenção de materiais, preparação e organização da Sala Capitular para reuniões.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|1M|Primeiro Mordomo|Responsável pela distribuição, manutenção e de guarda de patrimônio do Capítulo.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|2M|Segundo Mordomo|Responsável pela distribuição, manutenção e de guarda de patrimônio do Capítulo.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoConselhoConsultivo.png)|CC|Conselho Consultivo||
