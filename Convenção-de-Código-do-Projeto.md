@@ -1,25 +1,25 @@
 **Índice**
 
 1. [Nome de Arquivos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#1-naming-files)
-2. [Classes](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#2-classes)
-3. [Métodos](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#3-methods)
-4. [Atributos/Variáveis](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#4-attributesvariables)
-5. [Tamanho de linha](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#5-line-length)
-6. [Comentários](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#6-comments)
-    * [6.1. Method Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#61-method-comments)
-    * [6.2. Single Line/Multiple Lines Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#62-single-linemultiple-lines-comments)
-    * [6.3. Statement Comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments)
-    * [6.4. File Initial Comment](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#64-file-initial-comment)
-7. [Keys & Indent](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#7-keys--indent)
-    * [7.1. General Rules](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#71-general-rules)
-    * [7.2. Blank Lines](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#72-blank-lines)
-    * [7.3. Blank Spaces](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#73-blank-spaces)
-    * [7.4. Line Breakers](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#74-line-breakers)
-    * [7.5. Annotations](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#75-annotations)
-8. [Test](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#8-test)
-9. [Exceptions](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#9-exceptions)
-10. [Asserts](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#10-asserts)
-11. [A Very Brief Example](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#11-a-very-brief-example)
+2. [Classes](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#2-classes)
+3. [Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#3-methods)
+4. [Atributos/Variáveis](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#4-attributesvariables)
+5. [Tamanho de linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#5-line-length)
+6. [Comentários](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#6-comments)
+    * [6.1. Comentários de Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#61-method-comments)
+    * [6.2. Comentários de Linha Simples/Linhas Múltiplas](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#62-single-linemultiple-lines-comments)
+    * [6.3. Statement Comments](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments)
+    * [6.4. Comentário Inicial de Arquivo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-file-initial-comment)
+7. [Chaves & Indentação](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#7-keys--indent)
+    * [7.1. Regras Gerais](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#71-general-rules)
+    * [7.2. Linhas em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#72-blank-lines)
+    * [7.3. Espaços em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#73-blank-spaces)
+    * [7.4. Quebra de Linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#74-line-breakers)
+    * [7.5. Anotações](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#75-annotations)
+8. [Teste](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#8-test)
+9. [Exceções](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#9-exceptions)
+10. [Asserts](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#10-asserts)
+11. [Um Breve Exemplo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#11-a-very-brief-example)
 
 # **1. Nome dos arquivos**
 
@@ -29,7 +29,7 @@
 * Importações
 * Classe E é métodos.
 
-Example:
+Exemplo:
 
 ```java
 /*****************************
@@ -306,7 +306,7 @@ Todos os arquivos de origem deve começar com um comentário c-estilo que conté
 
 ### **7.1 General Rules**
 
-All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/AndroidSlaves/saudeemcasa/wiki/Project-Code-Convention#63-statement-comments). 
+All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments). 
 
 ```java
    // Correct way.
