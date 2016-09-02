@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto capGama. **Esta interação compreende o intervalo: 15/08/2016 - 02/09/2016.** 
+Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto DeMans. **Esta interação compreende o intervalo: 15/08/2016 - 02/09/2016.** 
 
 ## 2. Plano da iteração
 
@@ -73,4 +73,4 @@ Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
 * Documento de arquitetura
-* Desenvolvimento dos proximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
+* Desenvolvimento dos próximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
