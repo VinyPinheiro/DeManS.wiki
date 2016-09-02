@@ -12,12 +12,12 @@ Este Plano de Teste é aplicado ao teste de todos os requisitos do DeMolay Mange
 
 A lista a seguir identifica os itens que foram identificados como alvos do teste. Essa lista representa o que será testado. Detalhes sobre cada teste serão determinados posteriormente à medida que os Casos de Teste forem identificados e os Scripts de Teste forem desenvolvidos.
 
-####Teste de Integridade dos Dados e do Banco de Dados
+#### 3.1. Teste de Integridade dos Dados e do Banco de Dados
 * Verificar acesso ao Banco de Dados;
 * Verificar interrupção durante atualizações de dados;
 * Verificar a recuperação correta de atualizações dos dados do banco de dados.
 
-#### Teste do Sistema
+#### 3.2. Teste do Sistema
 * Verificar Caso de Uso Login; 
 * Verificar Caso de Uso Administrar Ata;
 * Verificar Caso de Uso Administrar Membro;
@@ -37,3 +37,29 @@ A lista a seguir identifica os itens que foram identificados como alvos do teste
 * Verificar Caso de Uso Visualizar Fluxo de Caixa;
 * Verificar Caso de Uso Visualizar Ata;
 * Verificar Caso de Uso Visualizar Histórico de Relatórios;
+
+#### Teste de Ciclo de Negócio
+
+#### Teste da Interface com o Usuário
+* Verificar a facilidade de navegação utilizando um conjunto de amostras de telas.
+
+#### Teste de Desempenho
+* Verificar o tempo de resposta para login;
+* Verificar o tempo de resposta para acesso ao Fluxo de Caixa.
+
+
+#### Teste de Carga
+*Verificar a resposta do sistema quando existir acessos simultâneos dos Membros;
+
+#### Teste de Segurança e Controle de Acesso
+* Verificar o Logon a partir de um PC local.
+* Verificar o Logon a partir de um PC remoto.
+* Verificar a segurança de Logon por meio de mecanismos de nome de usuário e senha.
+
+#### Teste de Failover / Recuperação
+
+#### Teste de Configuração
+
+#### Teste de Instalação
+#### Verificar instalação da parte servidor.
+#### Verificar instalação da parte cliente.
