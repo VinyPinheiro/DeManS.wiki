@@ -71,8 +71,8 @@ As principais considerações para a estratégia de teste são as técnicas a se
 #5. Tipos de Teste
 
 ###Teste de Integridade dos Dados e do Banco de Dados
-|Seção do Plano de Teste| Descrição|
 |---|---|
+|Seção do Plano de Teste| Descrição|
 |Objetivo do Teste:|         |
 |Técnica:|                   |
 |Critérios de Conclusão:|    |
