@@ -3,11 +3,16 @@
 O documento de visão, tem como principal função, obter um entendimento geral e objetivo do projeto em conjunto com ao Capítulo DeMolay do Gama/DF, analisando as necessidades de todos os envolvidos. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades. Os detalhes de como o sistema satisfaz essas necessidades são descritos no caso de uso e nas especificações suplementares.	
 
 ##1.1 Finalidade 
+
 A finalidade deste documento é abordar o projeto de forma ampla, expondo as características gerais de forma clara e objetiva, para que todos os envolvidos possam ter uma visão única do projeto.
 
 ##1.2 Escopo
 
+Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da faculdade de engenharia (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Lucas Brilhante, Vinicius Carvalho, Vinicius Pinheiro e Iolane Andrade, tem como objetivo desenvolver um projeto afim de aplicar os conhecimentos adquiridos em sala, bem como construir um software para o Capitulo DeMoley, tendo a intenção que possa também atender qualquer outro capitulo DeMoley.
+O foco do software que deverá ser desenvolvido é a administração de um capítulo, neste caso, mais especificamente o Capítulo Gama nº 730 da Ordem DeMolay, filiado ao Supremo Conselho da Ordem DeMolay para a República Federativa do Brasil. Tendo em vista que para sua administração não há nenhum sistema informatizado e tudo é controlado via papéis, o que causa perdas, dificuldade de rastreabilidade da informação e dificuldade para organização dos materiais. A solução de software deverá contemplar: cadastro básico dos dados dos membros, controle de frequência nas reuniões, controle financeiro, armazenagem documentos produzidos advindo de trabalhos ritualísticos, local para armazenagem de Ata de reunião, com template. Tendo em vista a atuação do sistema, podemos definir como usuários primários a diretoria do capítulo, bem como os membros de comissões ligados a um desses cargos. Os usuários secundários serão todos os demais membros do capítulo, os terciários seriam os pais dos membros.
+
 ##1.3 Definições, Acrônimos e Abreviações 
+
 DeMolay - Ordem DeMolay - É um ordem discreta de princípios filantrópicos juvenis e fraternais para jovens de 12 a 21 anos de idade incompletos de sexo masculino.
 Capítulo - Local de reunião de membros. São empresas constituídas pela união de alunos matriculados em cursos de graduação em instituições de ensino superior, organizados em uma associação civil com o intuito de realizar projetos e serviços sem fins lucrativos.
 
@@ -55,6 +60,8 @@ Capítulo - Local de reunião de membros. São empresas constituídas pela uniã
 
 ##3.3 Ambiente do Usuário
 
+No ambiente atual, os membros do capitulo DeMoley utilizam-se de registros manuais no papel.
+
 ##3.4 Principais Necessidades dos Usuários ou dos Envolvidos
 
 O objetivo deste projeto é desenvolver uma solução de software que entregue valor aos seus usuários, que são os membros, com faixa etária de 12 à 21 anos, do Capítulo Gama nº 730 da Ordem DeMolay. Desta forma, espera-se que o software possua um ambiente agradável e de fácil interação, e que desperte interesse nos usuários.
@@ -80,8 +87,11 @@ SISDM 2.0: Atual sistema de gestão DeMolay, sistema que gerencia a ordem DeMola
 
 ##4.2 Suposições e Dependências
 
+##4.3 Suposições e Dependências
+
+A aplicação tem como objetivo ser uma ferramenta online, podendo ser acessada por qualquer navegador. Dessa forma não haverão especificações específicas para os usuários. Quanto ao servidor, deve rodar Java.
+
 #5. Recursos do Produto
 
-#6. Outros Requisitos do Produto
-
+Os recursos do sistema foram descritos em formato de casos de uso, que pode ser encontrado [aqui](https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Casos-de-Uso).
 
