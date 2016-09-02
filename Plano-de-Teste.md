@@ -153,7 +153,7 @@ As principais considerações para a estratégia de teste são as técnicas a se
 # 6. Ferramentas
 As seguintes ferramentas serão empregadas para o teste do sistema:
 |Quesito                                           |Ferramenta               | Versão      |
-|--- |--- | --- |
+|---|---|---|
 |Gerenciamento de Teste                            |                         |             |
 |Controle de Defeitos                              |                         |             |
 |Teste Funcional                                   |                         |             |
