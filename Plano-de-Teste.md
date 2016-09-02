@@ -71,11 +71,100 @@ As principais considerações para a estratégia de teste são as técnicas a se
 #5. Tipos de Teste
 
 ###Teste de Integridade dos Dados e do Banco de Dados
-|---|---|
 |Seção do Plano de Teste| Descrição|
+|---|---|
 |Objetivo do Teste:|         |
 |Técnica:|                   |
 |Critérios de Conclusão:|    |
 |Considerações Especiais:|   |
+
+###Teste do Sistema
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Ciclo de Negócio
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste da Interface com o Usuário
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Desempenho
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Carga
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Segurança e Controle de Acesso
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Failover / Recuperação
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Configuração
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+###Teste de Instalação
+|Seção do Plano de Teste| Descrição|
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
+|Considerações Especiais:|   |
+
+# 6. Ferramentas
+As seguintes ferramentas serão empregadas para o teste do sistema:
+ |Quesito| Ferramenta| Versão|
+|---|---|
+|Gerenciamento de Teste| | |
+|Controle de Defeitos| | |
+|Teste Funcional| | |
+|Teste de Desempenho| | |
+|Gerador de Perfil ou Monitor de Cobertura de Teste| | |
+|Outras Ferramentas de Teste| | |
+|Gerenciamento de Projeto| | |
+|Ferramentas de DBMS| | |
+
+
+
+
 
 
