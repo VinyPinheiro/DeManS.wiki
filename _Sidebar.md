@@ -9,6 +9,7 @@
 * [Modelo de Domínio](https://github.com/VinyPinheiro/CapGama/wiki/Modelo-de-dominio)
 * [Diagrama de Sequência do sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 * [Plano de Medições](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
+* [Plano de Teste](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
 
 ### Especificação de Caso de Uso
 * [UC01](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
