@@ -12,28 +12,28 @@ Este Plano de Teste é aplicado ao teste de todos os requisitos do DeMolay Mange
 
 A lista a seguir identifica os itens que foram identificados como alvos do teste. Essa lista representa o que será testado. Detalhes sobre cada teste serão determinados posteriormente à medida que os Casos de Teste forem identificados e os Scripts de Teste forem desenvolvidos.
 
-* Teste de Integridade dos Dados e do Banco de Dados
-** Verificar acesso ao Banco de Dados;
-** Verificar interrupção durante atualizações de dados;
-** Verificar a recuperação correta de atualizações dos dados do banco de dados.
+##Teste de Integridade dos Dados e do Banco de Dados
+* Verificar acesso ao Banco de Dados;
+* Verificar interrupção durante atualizações de dados;
+* Verificar a recuperação correta de atualizações dos dados do banco de dados.
 
-* Teste do Sistema
-* * Verificar Caso de Uso Login; 
-* * Verificar Caso de Uso Administrar Ata;
-* * Verificar Caso de Uso Administrar Membro;
-* * Verificar Caso de Uso Administrar Frequência;
-* * Verificar Caso de Uso Administrar Fluxo de Caixa;
-* * Verificar Caso de Uso Administrar Arquivos de Instrução e Trabalhos Ritualísticos;
-* * Verificar Caso de Uso Administrar Agenda;
-* * Verificar Caso de Uso Administrar Planejamento de Gestão;
-* * Verificar Caso de Uso Administrar Relatórios de Comissão;
-* * Verificar Caso de Uso Recebimento de Caixa;
-* * Verificar Caso de Uso Controlar Sindicâncias;
-* * Verificar Caso de Uso Visualizar Agenda;
-* * Verificar Caso de Uso Visualizar Plano de Gestão;
-* * Verificar Caso de Uso Visualizar Relatórios de Comissão;
-* * Verificar Caso de Uso Visualizar Dados de Membros;
-* * Verificar Caso de Uso Visualizar Arquivos Ritualisticos;
-* * Verificar Caso de Uso Visualizar Fluxo de Caixa;
-* * Verificar Caso de Uso Visualizar Ata;
-* * Verificar Caso de Uso Visualizar Histórico de Relatórios;
+## Teste do Sistema
+* Verificar Caso de Uso Login; 
+* Verificar Caso de Uso Administrar Ata;
+* Verificar Caso de Uso Administrar Membro;
+* Verificar Caso de Uso Administrar Frequência;
+* Verificar Caso de Uso Administrar Fluxo de Caixa;
+* Verificar Caso de Uso Administrar Arquivos de Instrução e Trabalhos Ritualísticos;
+* Verificar Caso de Uso Administrar Agenda;
+* Verificar Caso de Uso Administrar Planejamento de Gestão;
+* Verificar Caso de Uso Administrar Relatórios de Comissão;
+* Verificar Caso de Uso Recebimento de Caixa;
+* Verificar Caso de Uso Controlar Sindicâncias;
+* Verificar Caso de Uso Visualizar Agenda;
+* Verificar Caso de Uso Visualizar Plano de Gestão;
+* Verificar Caso de Uso Visualizar Relatórios de Comissão;
+* Verificar Caso de Uso Visualizar Dados de Membros;
+* Verificar Caso de Uso Visualizar Arquivos Ritualísticos;
+* Verificar Caso de Uso Visualizar Fluxo de Caixa;
+* Verificar Caso de Uso Visualizar Ata;
+* Verificar Caso de Uso Visualizar Histórico de Relatórios;
