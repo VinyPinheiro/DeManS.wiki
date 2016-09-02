@@ -68,3 +68,13 @@ A lista a seguir identifica os itens que foram identificados como alvos do teste
 
 As principais considerações para a estratégia de teste são as técnicas a serem utilizadas e o critério para saber quando o teste está concluído. Além das considerações fornecidas para cada teste a seguir, o teste deve ser executado apenas utilizando bancos de dados conhecidos e controlados, em ambientes protegidos.
 
+#5. Tipos de Teste
+
+###Teste de Integridade dos Dados e do Banco de Dados
+|Seção do Plano de Teste| Descrição|
+|Objetivo do Teste:| ---|
+|Técnica:|---|
+|Critérios de Conclusão:|  |
+|Considerações Especiais:|   |
+
+
