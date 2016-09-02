@@ -46,4 +46,42 @@ Capítulo - Local de reunião de membros. São empresas constituídas pela uniã
 |Nome|Descrição|Responsabilidade|Envolvido
 |---|---|---|---|
 |CC|Conselho Consultivo |Acompanha, fiscaliza e auxilia os membros com dúvidas e dificuldades|Conselho Consultivo|
+|MC|Ocupa a mesma posição de um presidente em qualquer outra organização, ele é o responsável pelo Capítulo.| Comandar e gerir todas as atividades do capítulo|DeMolays Ativos do Capítulo|
+|1C|O 1ºC de um Capítulo deve estar preparado e pronto sempre para assumir os deveres e responsabilidades de MC. O 1ºC deve aliviar o trabalho do MC, deve acompanhar todos os assuntos do Capítulo e estar por dentro de todos os assuntos.|Acompanhar todas as atividades administrativas(Secretária e tesouraria) e é responsável pelo incremento de novos membros do capítulo|DeMolays Ativos do Capítulo|
+|2C|O 2ºC tem dever de treinar os novos iniciados em coisas da ritualística e sobre a Ordem DeMolay.|Responsável pelo armazenamento dos trabalhos ritualísticos e por materiais que remetam a ritualística, história e filosofia da Ordem DeMolay|DeMolays Ativos do Capítulo|
+|Escrivão||Responsável por toda a correspondência do capítulo|Edição das atas de reúnião, Da frequencia dos membros, Da entrada monetária do capítulo e Dos dados dos membros|DeMolays Ativos do Capítulo
+|Tesoureiro||Responsável pela contabilidade do capítulo.|DeMolays Ativos do Capítulo|
+|Membro|Todo DeMolay que não ocupa cargo de diretoria|Relatórios com as atividades da comissão que participa e Participar das atividades do capítulo|DeMolays Ativos do Capítulo|
+
+##3.3 Ambiente do Usuário
+
+##3.4 Principais Necessidades dos Usuários ou dos Envolvidos
+
+O objetivo deste projeto é desenvolver uma solução de software que entregue valor aos seus usuários, que são os membros, com faixa etária de 12 à 21 anos, do Capítulo Gama nº 730 da Ordem DeMolay. Desta forma, espera-se que o software possua um ambiente agradável e de fácil interação, e que desperte interesse nos usuários.
+O produto será implementado na forma de uma aplicação Web que manterá os dados “em nuvem”, fazendo assim com que as informações estejam disponíveis apenas tendo internet.
+A aplicação terá poucas restrições ambientais, tendo em vista que para o acesso é necessário apenas um aparelho com internet, podendo ser esse aparelho ou um celular, ou um tablet ou um computador.
+
+|Necessidade|Prioridade|Preocupações|Solução Atual|Soluções Propostas|
+|---|---|---|---|---|
+|Divulgação das informações administrativas intra capitular.|Alta|Persistência de todos as informações administrativas, devido a rotatividade dos membros.|Documentos físicos|Cadastro em uma base de dados permitindo acesso a informação para todos os membros.|
+|Controle de frequencia dos membros|Alta|Com a troca de gestão anual, no momento de decisões do capítulo, como a frequencia é um fator para votação, perde-se tempo procurando frequencia de gestões anteriores|Frequencia em documento físico|Sistema com o controle de frequencia de membros, reunindo todo o histórico de frequencia|
+|Arquivamento de Atas de Reunião|Alta|Por se tratar de um público jovem, papéis acabam sendo perdidos ou mau armazenados.|Documentos Físicos apenas.|Sistema para criação, armazenagem e impressão de atas de reunião.|
+|Controle de fluxo de caixa|Alta|Ter de maneira mais simplificada e com maior transparência todo o fluxo de caixa do capítulo|caderno de fluxo de caixa.||
+|Armazenamento e divulgação de trabalhos ritualísticos|Média|Ter todos os trabalhos ritualísticos feitos em uma plataforma para que todos os membros sempre possam vê-los|Arquivo físico|Sistema com área para compartilhamento de trabalhos ritualísticos e instruções sobre a ordem para novos membros.|
+|Divulgação do calendário de atividades e plano de gestão|Baixa|Dificuldade da disponibilização do calendário de atividades e plano de gestão|Material físico entregue na primeira reunião da gestão|Sistema para divulgação efetiva do calendário de atividades estipulado pelo MC e o seu plano de gestão|
+
+##3.5 Alternativas e Concorrência
+
+SISDM 2.0: Atual sistema de gestão DeMolay, sistema que gerencia a ordem DeMolay a nível nacional e estadual. Este traz materiais ritualísticos disponibilizados pelo SCODRFB, Atos, decretos e normas do SCODRFB, dados dos membros e regularização de membros/capítulo. Sistema com foco principal na instância Nacional da ordem DeMolay e com algumas funcionalidades para os GCEs e capítulos. No nível de capítulo, o sisdm atende  apenas ao cadastro dos dados do membros, campanha nacional de incentivo a frequencia para MC, inscrições em eventos do SCORDFB e acesso a materiais ritualísticos, atos, decretos e normas.
+
+#4. Visão Geral do Produto
+
+##4.1 Perspectiva do Produto
+
+##4.2 Suposições e Dependências
+
+#5. Recursos do Produto
+
+#6. Outros Requisitos do Produto
+
 
