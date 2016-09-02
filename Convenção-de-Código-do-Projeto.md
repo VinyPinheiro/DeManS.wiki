@@ -1,8 +1,8 @@
 **Índice**
 
-1. [Nome de Arquivos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#1-naming-files)
+1. [Nome de Arquivos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#1-nome-dos-arquivos)
 2. [Classes](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#2-classes)
-3. [Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#3-methods)
+3. [Métodos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#3-métodos)
 4. [Atributos/Variáveis](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#4-attributesvariables)
 5. [Tamanho de linha](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#5-line-length)
 6. [Comentários](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#6-comments)
@@ -10,7 +10,7 @@
     * [6.2. Comentários de Linha Simples/Linhas Múltiplas](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#62-single-linemultiple-lines-comments)
     * [6.3. Statement Comments](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments)
     * [6.4. Comentário Inicial de Arquivo](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#64-file-initial-comment)
-7. [Chaves & Indentação](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#7-keys--indent)
+7. [Chaves & Indentação](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#7-chaves--indentação)
     * [7.1. Regras Gerais](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#71-general-rules)
     * [7.2. Linhas em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#72-blank-lines)
     * [7.3. Espaços em Branco](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#73-blank-spaces)
@@ -302,14 +302,14 @@ Todos os arquivos de origem deve começar com um comentário c-estilo que conté
 ```
 
 
-# **7. Keys & Indent:**
+# **7. Chaves & Indentação:**
 
-### **7.1 General Rules**
+### **7.1 Regras Gerais**
 
-All keys must be in the same line of command. The value of a tab must be equivalent to 4 spaces. Every `if` statement shall have your `else` . If the latter does not take any action should be a comment, as specified in [statement comments](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments). 
+Todas as chaves devem estar na mesma linha de comando. O valor de um separador deve ser equivalente a 4 espaços. Cada declaração de `if`deve ter o seu respectivo `else`. Se este último não tomar qualquer ação deve haver um comentário, conforme especificado no [Comentários declaração] (https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#63-statement-comments ).
 
 ```java
-   // Correct way.
+   // Maneira Correta/Correct way.
     if(gps.canGetLocation()) {
         double userLongitude = gps.getLongitude();
         double userLatitude = gps.getLatitude();
@@ -323,7 +323,7 @@ All keys must be in the same line of command. The value of a tab must be equival
          return false;
     }
 
-   // Wrong Way.
+   // Maneira Errada/Wrong Way.
 if ( gps.canGetLocation() == true) 
   {
         double userLongitude = gps.getLongitude();
@@ -337,9 +337,9 @@ if ( gps.canGetLocation() == true)
   }
 ```
 
-### **7.2 Blank Lines**
+### **7.2 Linhas em Branco**
 
-The variable declarations and methods must be separated each by a blank line. Between the sentences package & import, must have a blank line. Between imports from different API's there must be a blank line.
+As declarações e os métodos de variáveis devem ser separados cada um por uma linha em branco. Entre o pacote de importação e frases, deve ter uma linha em branco. Entre as importações de diferentes APIs deve haver uma linha em branco.
 
 ```java
 package mds.gpp.saudeemcasa.view;
@@ -363,12 +363,12 @@ public class GoogleMapDrugStore extends FragmentActivity {
     protected void onCreate(Bundle savedInstanceState) 
 ```
 
-### **7.3 Blank Spaces**
+### **7.3 Espaços Em Branco**
 
-Each attribution, with the operator '=' must be followed with an unitary space before & after. In the use of a comma, there must be an empty space after. There must be space between the closing of parenthesis and method keys. In logical & arithmetic operations, there must be a blank space between the operators and operands.
+Cada atribuição, com o operador '=' deve ser seguido com um espaço unitário antes e depois. Na utilização de uma vírgula, tem de haver um espaço vazio depois. Deve haver espaço entre o fechamento de parênteses e chaves de método. Em operações lógicas e aritméticas, deve haver um espaço em branco entre os operadores e operandos.
 
 ```java
-// Correct Way.
+// Maneira Correta/Correct Way.
 private static final long MIN_TIME_BW_UPDATES = 1000 * 60 * 1;
 
 public Location getLocation() {
@@ -377,7 +377,7 @@ public Location getLocation() {
     ...
 }
 
-// Wrong Way.
+// Maneira Errada/Wrong Way.
 private static final long MIN_TIME_BW_UPDATES=1000*60*1;
 
 public Location getLocation(){
@@ -387,44 +387,44 @@ public Location getLocation(){
 }
 ```
 
-### **7.4 Line Breakers**
+### **7.4 Quebra de Linha**
 
-Instructions that break the line must be aligned with the operator '+' in the next line. In parameters, the line breaker (if necessary) must be after a comma.
+Instruções que quebram a linha deve estar alinhado com o operador '+' na linha seguinte. Em parâmetros, o disjuntor de linha (se necessário) deve ser depois de uma vírgula.
 
 ```java
-    // Correct Way.
+    // Mneira Correta/Correct Way.
     String jsonPrivate = httpConnectionPrivate.RequestAllDrugstoresByUF("http://159." +
         "203.95.153:3000/farmacia_popular_conveniada");
 
-    // Wrong Way.
+    // Maneira Errada/Wrong Way.
     textViewDistance.setText(convertToKM(this.lista.get(position).getDistance()).toString() + " Km");
 
 ```
 
-### **7.5 Annotations**
+### **7.5 Anotações/Annotations**
 
-Annotations should be written in previous line, see samples:
+Anotações deve ser escrito em linha anterior, ver amostras:
 
 ```java
-    // Correct way.
+    // Modo Correto/Correct way.
     @Override
     public int getCount() {
         ...
     }
 
-    // Wrong way.
+    // Modo Errado/Wrong way.
     @Override public int getCount() {
         ...
     }
 ```
-It should be used in any kind of annotation and any place.
+Esse tipo de regra deve ser aderida a qualquer tipo de anotação presente no código.
 
 # **8. Test**
-The name of the test classes must have "Test" followed by the name of the tested class. 
+O nome das classes de teste devem ser iniciados pela palavra "Test" seguido do nome da classe testada.
 ```java
    TestHospitalDao.java
 ```
-The name of the methods must sugest the funcionality witch is being tested.
+O nome dos métodos devem sugerir a funcionalidade que está sendo testado.
 
 ```java
  @Test
@@ -435,11 +435,9 @@ The name of the methods must sugest the funcionality witch is being tested.
     }
 ```
 
-# **9. Exceptions**
+# **9. Exceções/Exceptions**
 
-When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
-
-When you finish the 'try', must start in the same line with the 'catch' with a space of the end of one and the beginning of the other.
+Ao usar os recursos para manipulação de exceção para os métodos ou expressões lógica e aritmética, essas regras se aplicam.
 
 ```java
                 try {
@@ -449,23 +447,23 @@ When you finish the 'try', must start in the same line with the 'catch' with a s
                 }
 ```
 
-When using "Throws" to pass the exception on to the next function in order to treat it, the method should look like this: 
+Ao usar "Throws" para passar a exceção para a próxima função, a fim de tratá-lo, o método deve ser semelhante a este:
 
 ```java
     public void initControllerHospital() throws ConnectionErrorException {
 ```
 
-# **10. Asserts**
+# **10. Assertivas/Asserts**
 
-When creating assert one must verify parameters to avoid GIGO (garbage in, garbage out). Follow the patterns of the example:
+Ao criar assertivas deve-se verificar parâmetros para evitar GIGO (Garbage In, Garbage Out). Seguir os padrões de exemplo:
 
 ```java
-    // Wrong
+    // Errado/Wrong
     public boolean insertDrugstore(DrugStore drugStore) {
         assert(drugStore != null);
         ...
     }
-    // Right
+    // Certo/Right
     public boolean insertDrugstore(DrugStore drugStore) {
         assert (drugStore != null) : "drugStore object must never be null";
         ...
@@ -473,7 +471,7 @@ When creating assert one must verify parameters to avoid GIGO (garbage in, garba
 ```
 
 
-# **11. A Very Brief Example**
+# **11. Um Breve Exemplo**
 
 ```java
 /***********************************
