@@ -22,7 +22,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Regras de negócio**
 
-* **Plano teste**
+* [**Plano de teste**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
 
 * [**Especificação de caso de uso Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
