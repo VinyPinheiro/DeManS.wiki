@@ -22,7 +22,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Regras de negócio**
 
-* **Plano teste**
+* [**Plano de teste**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
 
 * [**Especificação de caso de uso Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
@@ -40,11 +40,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * [**Implementação do caso de uso Cadastrar membro**](https://github.com/VinyPinheiro/DeManS)
 
-### 2.2 Cronograma
+* [**Logo**](https://github.com/VinyPinheiro/CapGama/blob/master/images/Logo-Final.png)
 
-----
-
-## 3. Recursos Humanos
+## 2. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
 
 **Lucas Brilhante** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
@@ -55,13 +53,13 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 
 **Iolane Andrade** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
-## 4. Casos de Uso
+## 3. Casos de Uso
 
 * **Login**
 
 * **Cadastrar membro**
 
-## 5. Critérios de Avaliação
+## 4. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
 
 * Cumprir todas as atividades do cronograma.
@@ -70,11 +68,9 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 
 * Casos de uso desenvolvidos e testados.
 
-## 6. Planejamento da próxima iteração
+## 5. Planejamento da próxima iteração
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
 * Documento de arquitetura
 * Desenvolvimento dos proximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
-
-## 7. Referências

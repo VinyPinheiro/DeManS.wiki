@@ -13,13 +13,13 @@ Diagrama de caso de uso
 
 UC03 - Administrar membro
 
-UC04 - Adminstrar Ata
+UC04 - Administrar Ata
 
-UC05 - Admistrar frequência
+UC05 - Administrar frequência
 
 UC06 - Administrar Fluxo de caixa
 
-UC07 - Adminstrar arquivos de instrução e trabalhos ritualísticos
+UC07 - Administrar arquivos de instrução e trabalhos ritualísticos
 
 UC08 - Administrar agenda
 

@@ -22,4 +22,4 @@
 |Tia|Quando dito por um membro da ordem é referência a mãe de outro demolay.|
 |Irmão|quando dito por um membro da ordem é referência a outro demolay|
 |Sindicância|Visita feita pelos demolays aos candidatos para iniciação com a finalidade de conhecer e levantar dados do candidato.|
-
+|Escrutínio|Processo de votação que utiliza urna.|
