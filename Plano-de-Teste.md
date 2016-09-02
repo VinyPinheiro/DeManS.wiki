@@ -12,12 +12,12 @@ Este Plano de Teste é aplicado ao teste de todos os requisitos do DeMolay Mange
 
 A lista a seguir identifica os itens que foram identificados como alvos do teste. Essa lista representa o que será testado. Detalhes sobre cada teste serão determinados posteriormente à medida que os Casos de Teste forem identificados e os Scripts de Teste forem desenvolvidos.
 
-##Teste de Integridade dos Dados e do Banco de Dados
+####Teste de Integridade dos Dados e do Banco de Dados
 * Verificar acesso ao Banco de Dados;
 * Verificar interrupção durante atualizações de dados;
 * Verificar a recuperação correta de atualizações dos dados do banco de dados.
 
-## Teste do Sistema
+#### Teste do Sistema
 * Verificar Caso de Uso Login; 
 * Verificar Caso de Uso Administrar Ata;
 * Verificar Caso de Uso Administrar Membro;
