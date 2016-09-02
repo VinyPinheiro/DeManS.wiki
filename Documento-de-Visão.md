@@ -60,7 +60,7 @@ Capítulo - Local de reunião de membros. São empresas constituídas pela uniã
 
 ##3.3 Ambiente do Usuário
 
-No ambiente atual, os membros do capitulo DeMoley utilizam-se de registros manuais no papel.
+No ambiente atual, os membros do capitulo DeMoley utilizam-se de registros manuais no papel. Esses processos podem ser encontrados [aqui.](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 
 ##3.4 Principais Necessidades dos Usuários ou dos Envolvidos
 
