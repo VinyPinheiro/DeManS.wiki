@@ -63,3 +63,8 @@ A lista a seguir identifica os itens que foram identificados como alvos do teste
 #### Teste de Instalação
 #### Verificar instalação da parte servidor.
 #### Verificar instalação da parte cliente.
+
+# 4. Estratégia do Teste
+
+As principais considerações para a estratégia de teste são as técnicas a serem utilizadas e o critério para saber quando o teste está concluído. Além das considerações fornecidas para cada teste a seguir, o teste deve ser executado apenas utilizando bancos de dados conhecidos e controlados, em ambientes protegidos.
+
