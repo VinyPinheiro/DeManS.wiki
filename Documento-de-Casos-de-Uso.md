@@ -1,8 +1,8 @@
 ##LISTA E PRIORIZAÇÃO DE CASOS DE USO
 
-UC01 - Fazer Login
+[UC01 - Cadastrar usuário](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
-UC02 - Cadastrar usuário
+[UC02 - Fazer Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 UC03 - Administrar membro
 

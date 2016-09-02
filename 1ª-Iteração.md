@@ -14,17 +14,19 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Diagrama de classe** 
 
-* **Diagrama de sequência**
+* [**Diagrama de sequência**](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 
-* **Documento de visão**
+* [**Documento de visão**](https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o)
 
-* **Priorização dos casos de uso**
+* [**Priorização dos casos de uso**](https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Casos-de-Uso)
 
 * **Regras de negócio**
 
-* **Plano teste*
+* **Plano teste**
 
-* **Especificação de caso de uso**
+* [**Especificação de caso de uso Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+
+* [**Especificação de caso de uso Cadastro de membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 * [**Convenção de código**](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
 
@@ -34,9 +36,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * [**Glossário**](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio)
 
-* **Implementação do caso de uso Login**
+* [**Implementação do caso de uso Login**](https://github.com/VinyPinheiro/DeManS)
 
-* **Implementação do caso de uso Cadastrar membro**
+* [**Implementação do caso de uso Cadastrar membro**](https://github.com/VinyPinheiro/DeManS)
 
 ### 2.2 Cronograma
 
@@ -76,4 +78,3 @@ Para a próxima iteração, as atividades a serem realizadas são:
 * Desenvolvimento dos proximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
 
 ## 7. Referências
-

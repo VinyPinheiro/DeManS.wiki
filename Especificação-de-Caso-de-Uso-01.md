@@ -1,0 +1,70 @@
+# Especificação de Caso de Uso
+## UC01 - Cadastrar Membro
+
+***
+### Descrição:
+Criar um perfil com o armazenamento de dados pessoais. 
+
+### Atores:
+CC
+
+### Precondição:
+Não há
+
+### Pós-Condição:
+Abrir a tela de login.
+
+### Regra de Negócio (Campos e Validação):
+
+| **Campo** | **Tipo** | **Obrigatoriedade[RN1]** | **Valor** |
+|---|---|---|---|
+|ID|Inteiro|Sim||
+|Nome|String (100 caracteres)|Sim|||
+|Data de nascimento|Date|Sim|Mascara: xx/xx/xxxxx|
+|Senha|Password (de 6 a 20 caracteres)|Sim||
+|Confirmação de senha|Password (de 6 a 20 caracteres)|Sim||
+|Cidade|String (50 caracteres) |Sim||
+|Estado|String (50 caracteres) |Sim||
+|CEP|String (9 caracteres)|Sim|Máscara: XXXXX-XXX|
+|Bairro|String (50 caracteres) |Sim||
+|Endereço|String (100 caracteres)|Sim||
+|Número|Inteiro |Sim||
+|Complemento|String (50 caracteres) |Não||
+|Telefone|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
+|Telefone dos pais|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
+|Grau|SelectBox|Não|Iniciático ou Demolay ou -----|
+|Situação|SelectBox|Sim|Demolay Ativo ou Sênior Demolay ou Demoley Irregular ou Demolay Inativo ou Maçom|
+
+[RN2] A senha deve conter no mínimo uma letra maiúscula, deve conter letras e números e não pode conter caracteres especiais (*$#@). 
+
+[RN3] A senha e a confirmação de senha devem ser iguais.
+
+### Fluxo Principal:
+* Preencher todos os campos obrigatórios;
+* Clicar em enviar;
+* [M4]
+
+### Fluxo Alternativo
+* Fluxo alternativo 1[FA1]:
+* Não preencher algum campo obrigatório[RN1];
+* Clicar em enviar;
+* [M1].
+
+Fluxo alternativo 2[FA2]:
+* Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
+* Preencher os demais campos corretamente;
+* Clicar em enviar;
+* [M2].
+
+Fluxo alternativo 3[FA3]:
+* Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
+* Preencher os demais campos corretamente;
+* Clicar em enviar;
+* [M3].
+
+###Mensagem: 
+
+* [M1] Preencha os campos obrigatórios.
+* [M2] Senha muito fraca.
+* [M3] Senhas diferem.
+* [M4] Cadastro enviado para para aprovação
