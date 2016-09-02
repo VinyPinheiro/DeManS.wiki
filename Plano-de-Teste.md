@@ -72,9 +72,10 @@ As principais considerações para a estratégia de teste são as técnicas a se
 
 ###Teste de Integridade dos Dados e do Banco de Dados
 |Seção do Plano de Teste| Descrição|
-|Objetivo do Teste:| ---|
-|Técnica:|---|
-|Critérios de Conclusão:|  |
+|---|---|
+|Objetivo do Teste:|         |
+|Técnica:|                   |
+|Critérios de Conclusão:|    |
 |Considerações Especiais:|   |
 
 
