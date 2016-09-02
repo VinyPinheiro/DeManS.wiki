@@ -1,7 +1,7 @@
-###DeMolay
+##DeMolay
 |Termo|Significado|
 |---|---|
-|Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e franternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
+|Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e fraternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
 |Grande Conselho Estadual (GCE)|Orgão responsável pela regulamentação da ordem demolay em cada estado.|
 |Supremo Conselho (SC)||
 |Supremo Conselho da Ordem DeMolay para o Brasil (SCODB)||
@@ -18,13 +18,13 @@
 |Presidente do Conselho Consultivo de um capítulo (PCC)||
 
 ## Cargos no Capítulo
-||Termo|Significado|
-|---|---|---|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Mestre Conselheiro (MC)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Primeiro Conselheiro (1C)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Segundo Conselheiro (2C)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Primeiro Diácono (1D)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Segundo Diácono (2D)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMordomo.png)|Primeiro Mordomo (1M)|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMordomo.png)|Segundo Mordomo (2M)||
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|Conselho Consultivo (CC)||
+||Sigla|Termo|Significado|
+|---|---|---|---|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|MC|Mestre Conselheiro||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|1C|Primeiro Conselheiro||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoMan.png)|2C|Segundo Conselheiro||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|1D|Primeiro Diácono||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoDiacono.png)|2D|Segundo Diácono||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|1M|Primeiro Mordomo|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargo1e2Mordomo.png)|2M|Segundo Mordomo||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/cargoConselhoConsultivo.png)|CC|Conselho Consultivo||
