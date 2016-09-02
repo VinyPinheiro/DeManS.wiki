@@ -17,3 +17,4 @@
 
 ###Documentos de Projeto
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
+* [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contrato-de-Opera%C3%A7%C3%A3o)
