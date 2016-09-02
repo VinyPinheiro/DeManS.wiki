@@ -2,72 +2,50 @@
 
 ##Descrição 
 
-###**Operação:** cadastrarMembro(nome,descricao,projeto,dataInicio,dataFim,responsaveis)
+###**Operação:** cadastrarMembro(nome, id, telefone, telefonePais, dataNascimento, grau, situacao)
 
-**Referências cruzadas:** Caso de Uso: Criar Atividade
+**Referências cruzadas:** Caso de Uso: Administrar Membro
 
 **Pré-condições:**
-* Estar logado. 
-* Selecionar uma instância de processo.
+* Estar logado com permissão de diretor. 
 
 **Pós-condições:** 
-* Uma instância de atividade foi criada.
-* Uma instância de atividade foi vinculado ao processo.
-* Uma instância de cronograma poderá ser gerada a partir das datas das atividades.
-* Uma instância de usuário poderá ser vinculada à uma instância de atividade.
+* Os dados cadastrais do novo membro foram enviados para salvar no banco de dados.
+* O banco de dados retorna a confirmação de gravação de persistência no banco.
+* O sistema apresenta mensagem de gravação dos dados ao usuário.
 
-###**Operação:** editarAtividade(nome,descricao,projeto,dataInicio,dataFim,responsaveis)
+###**Operação:** editarMembro(nome, id, telefone, telefonePais, dataNascimento, grau, situacao)
 
-**Referências cruzadas:** Caso de Uso: Criar Atividade
+**Referências cruzadas:** Caso de Uso: Administrar Membro
 
 **Pré-condições:** 
-* Haver uma instância de atividade previamente criada.
-* Ser dono do processo cuja atividade pertence.
-
+* Estar logado com permissão de diretor. 
 
 **Pós-condições:** 
-* A instância de atividade foi alterada.
-* As datas da atividade foram alteradas no cronograma.
+* Os novos dados cadastrais do membro foram enviados para salvar no banco de dados.
+* O banco de dados retorna a confirmação de gravação de persistência no banco.
+* O sistema apresenta mensagem de gravação dos dados ao usuário.
  
 
 
-###**Operação:** excluirAtividade(atividade)
+###**Operação:** excluirMembro(atividade)
 
-**Referências cruzadas:** Caso de Uso: Criar Atividade
+**Referências cruzadas:** Caso de Uso: Administrar Membro
+
+**Pré-condições:**
+* Estar logado com permissão de diretor. 
+
+**Pós-condições:** 
+* Os dados do membro foram excluídos da base de dados.
+* O membro excluído não fará mais parte da instância de membros. 
+
+###**Operação:** visualizarMembro(id)
+
+**Referências cruzadas:** Caso de Uso: Visualizar Membro
 
 **Pré-condições:**
 * Estar logado.
-* Haver uma instância de atividade previamente criada.
-* Ser dono do processo cuja atividade pertence.
+* Existir uma instância de membro previamente criada.
 
 **Pós-condições:** 
-* A instância de atividade foi excluída.
-* Os usuários responsáveis por aquela instância de atividade não podem visualizar o processo se não estiverem designados à outras instâncias de atividade.
-* A de atividade excluída nao fará mais parte da instância de cronograma de atividades 
-
-###**Operação:** designarResponsavelDeAtividade(atividade)
-
-**Referências cruzadas:** Caso de Uso: Criar Atividade
-
-**Pré-condições:** 
-* Estar logado.
-* Ser dono do processo cuja atividade pertence.
-* Haver uma instância de atividade previamente criada.
-
-**Pós-condições:** 
-* Uma instância de usuário foi designada como responsável para a atividade.
-* O usuário responsável pela atividade terá as datas da atividade incluídas em seu cronograma.
-* O usuário responsável pela atividade poderá finalizar a atividade.
-
-###**Operação:** finalizarAtividade(atividade)
-
-**Referências cruzadas:** Caso de Uso: Criar Atividade
-
-**Pré-condições:**
-* Estar logado.
-* Existir uma instância de atividade previamente criada.
-* Ser responsável pela atividade em questão.
-
-**Pós-condições:** 
-* Uma mudança no atributo status da atividade foi alterada.
-* As datas da atividade em questão foram retiradas do cronograma.
+...
