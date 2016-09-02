@@ -5,6 +5,10 @@ Diagrama de caso de uso
 
 [Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v1.jpg)
 
+Diagrama de atores
+![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v1.png)
+[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v1.png)
+
 ##LISTA E PRIORIZAÇÃO DE CASOS DE USO
 
 [UC01 - Cadastrar usuário](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
