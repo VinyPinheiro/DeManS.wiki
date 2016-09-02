@@ -40,7 +40,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * [**Implementação do caso de uso Cadastrar membro**](https://github.com/VinyPinheiro/DeManS)
 
-*[**Desenhar Logo**](https://github.com/VinyPinheiro/CapGama/blob/master/images/Logo-Final.png)
+* [**Logo**](https://github.com/VinyPinheiro/CapGama/blob/master/images/Logo-Final.png)
 
 ## 2. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
