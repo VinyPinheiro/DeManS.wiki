@@ -85,13 +85,12 @@ SISDM 2.0: Atual sistema de gestão DeMolay, sistema que gerencia a ordem DeMola
 
 ##4.1 Perspectiva do Produto
 
-##4.2 Suposições e Dependências
+O produto atuará de forma independente de qualquer outro sistema. 
 
-##4.3 Suposições e Dependências
+##4.2 Suposições e Dependências
 
 A aplicação tem como objetivo ser uma ferramenta online, podendo ser acessada por qualquer navegador. Dessa forma não haverão especificações específicas para os usuários. Quanto ao servidor, deve rodar Java.
 
 #5. Recursos do Produto
 
 Os recursos do sistema foram descritos em formato de casos de uso, que pode ser encontrado [aqui](https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Casos-de-Uso).
-
