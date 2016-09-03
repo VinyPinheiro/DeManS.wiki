@@ -1,3 +1,4 @@
+![#Política de Branches](https://github.com/VinyPinheiro/DeManS/blob/planoMedicoes/images/politica_branches.JPG)
 ##Repositório
 O repositório DeMans utiliza do sistema distribuído de controle de versão de código pela facilidade de uso e distribuição do código, e disponibilidade de guias e manuais de utilização/instalação.
 
