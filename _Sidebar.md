@@ -1,5 +1,5 @@
 ###Contexto
-* [Contexto CapGama](https://github.com/VinyPinheiro/CapGama/wiki/Contexto)
+* [Contexto DeMans](https://github.com/VinyPinheiro/CapGama/wiki/Contexto)
 
 ###Documentos de Análise
 * [Documento de Visão](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Vis%C3%A3o)
@@ -7,14 +7,14 @@
 * [Glossário](https://github.com/VinyPinheiro/CapGama/wiki/Gloss%C3%A1rio)
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
 * [Modelo de Domínio](https://github.com/VinyPinheiro/DeManS/wiki/Modelo-de-dom%C3%ADnio)
-* [Diagrama de Sequência do sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
+* [Diagrama de Sequência do Sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
 * [Plano de Medições](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
 * [Plano de Teste](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
 * [Modelagem de Processo](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 
 ### Especificação de Caso de Uso
 * [UC01](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
-* [UC02](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
+* [UC02 - Efetuar Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 ###Documentos de Projeto
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
