@@ -1,11 +1,11 @@
-##DeMolay
+#Ordem DeMolay
 |Sigla|Termo|Significado|
 |---|---|---|
-|Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e fraternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
+||Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e fraternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
 |GCE|Grande Conselho Estadual|Orgão responsável pela regulamentação da ordem Demolay em cada estado.|
-|SC|Supremo Conselho||
-|SCODB|Supremo Conselho da Ordem DeMolay para o Brasil||
-|SCORFB|Supremo Conselho da Ordem DeMolay para a República Federativa do Brasil||
+|SC|Supremo Conselho|Órgãos que regulam a Ordem Demolay no Brasil.|
+|SCODB|Supremo Conselho da Ordem DeMolay para o Brasil|A primeira entidade máxima da Ordem Demolay no Brasil, mas não é reconhecida pelo Demolay Internacional|
+|SCORFB|Supremo Conselho da Ordem DeMolay para a República Federativa do Brasil|A entidade máxima da Ordem Demolay no Brasil reconhecida pelo Demolay Internacional, atualmente, única representante do Brasil na Ordem Demolay.|
 |![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
 |![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo Gama|Capítulo Gama nº730 da Ordem DeMolay jurisdicionado ao Supremo Conselho da Ordem Demolay para a República Federativa do Brasil.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/senior.png)|Sênior|Membro da Ordem DeMolay que atingiu a maioridade (21 anos).|
@@ -15,11 +15,11 @@
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/presidente.png)|Presidente do Conselho Consultivo de um capítulo (PCC)||
 ||Sindicância|Visita feita pelos demolays aos candidatos para iniciação com a finalidade de conhecer e levantar dados do candidato.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/vote.png)|Escrutínio|Processo de votação que utiliza urna.|
-||Administrar|Criar, deletar e editar|
+||Administrar|Criar, editar e excluir|
 
 
 ## Cargos no Capítulo
-||Sigla|Termo|Significado|
+|#|Sigla|Termo|Significado|
 |---|---|---|---|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargoMan.png)|MC|Mestre Conselheiro|Representante maior de um Capítulo, dentro e fora da Ordem Demolay, ocupa a mesma posição de um presidente em qualquer outra organização.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargoMan.png)|1C|Primeiro Conselheiro|Auxiliar do Mestre Conselheiro. Deve ser capaz de assumir os deveres e responsabilidades do Mestre Conselheiro.|
