@@ -1,8 +1,8 @@
 **Índice**
 
-1. [Termos](https://github.com/VinyPinheiro/DeManS/wiki/Glossário#ordem-demolay)
-2. [Órgãos Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Glossário#orgãos-demolay)
-3. [Cargos Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Glossário#cargos-no-capítulo)
+1. [Termos](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio#ordem-demolay)
+2. [Órgãos Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio#%C3%93rg%C3%A3os-demolay)
+3. [Cargos no Capítulo Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio#cargos-no-cap%C3%ADtulo)
 
 #Ordem DeMolay
 |#|Termo|Significado|
