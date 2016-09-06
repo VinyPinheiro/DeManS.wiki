@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da primeira iteração do projeto DeMans. **Esta interação compreende o intervalo: 03/09/2016 - 17/09/2016.** 
+Esse documento tem por objetivo mostrar o planejamento das atividades da segunda iteração do projeto DeMans. **Esta interação compreende o intervalo: 03/09/2016 - 17/09/2016.** 
 
 ## 2. Plano da iteração
 
@@ -12,11 +12,13 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Diagrama de classe** 
 
-* **Regras de negócio**
+* **Documento de Arquitetura** 
 
-* [**Especificação de caso de uso Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+* [**Especificação de caso de uso Fazer Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
-* [**Especificação de caso de uso Cadastro de membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
+* [**Especificação de caso de uso Cadastrar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
+
+* **Especificação de caso de uso Editar Membro**
 
 * [**Plano de gerência e configuração**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
@@ -27,19 +29,21 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 ## 2. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
 
+**Iolane Andrade** - Desenvolvedora, Gerente de Configuração, Gerente de projeto.
+
 **Lucas Brilhante** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 **Vinícius Carvalho** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 **Vinicius Pinheiro** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
-**Iolane Andrade** - Desenvolvedora, Gerente de Configuração, Gerente de projeto.
-
 ## 3. Casos de Uso
 
 * **Login**
 
 * **Cadastrar membro**
+
+* **Editar membro**
 
 ## 4. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
@@ -54,5 +58,4 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-* Documento de arquitetura
 * Desenvolvimento dos próximos [casos de uso priorizados](https://github.com/VinyPinheiro/CapGama/wiki/Documento-de-Casos-de-Uso).
