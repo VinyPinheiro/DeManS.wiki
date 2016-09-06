@@ -11,7 +11,7 @@
 
 * [Iteração 01](https://github.com/VinyPinheiro/CapGama/wiki/1%C2%AA-Itera%C3%A7%C3%A3o)
 * [Iteração 02](https://github.com/VinyPinheiro/CapGama/wiki/2%C2%AA-Itera%C3%A7%C3%A3o)
-* [Iteração 03](https://github.com/VinyPinheiro/CapGama/wiki/3%C2%AA-Itera%C3%A7%C3%A3o)
+* [Iteração 03](https://github.com/VinyPinheiro/DeManS/wiki/3%C2%AA-Itera%C3%A7%C3%A3o)
 * [Iteração 04](https://github.com/VinyPinheiro/CapGama/wiki/4%C2%AA-Itera%C3%A7%C3%A3o)
 * [Iteração 05](https://github.com/VinyPinheiro/CapGama/wiki/5%C2%AA-Itera%C3%A7%C3%A3o)
 * [Iteração 06](https://github.com/VinyPinheiro/CapGama/wiki/6%C2%AA-Itera%C3%A7%C3%A3o)
