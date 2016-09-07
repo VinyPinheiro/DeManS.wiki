@@ -8,7 +8,7 @@ A finalidade deste documento é abordar o projeto de forma ampla, expondo as car
 
 ##1.2 Escopo
 
-Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da faculdade de engenharia (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Lucas Brilhante, Vinicius Carvalho, Vinicius Pinheiro e Iolane Andrade, tem como objetivo desenvolver um projeto afim de aplicar os conhecimentos adquiridos em sala, bem como construir um software para o Capitulo DeMoley, tendo a intenção que possa também atender qualquer outro capitulo DeMoley.
+Este documento atende à disciplina de Desenho de Software do curso de Engenharia de software da faculdade de engenharia (FGA) da Universidade de Brasília (UnB). Dentro da disciplina, o grupo composto por Lucas Brilhante, Vinicius Carvalho, Vinicius Pinheiro e Iolane Andrade, tem como objetivo desenvolver um projeto afim de aplicar os conhecimentos adquiridos em sala, bem como construir um software para o Capitulo DeMolay, tendo a intenção que possa também atender qualquer outro capitulo DeMolay.
 O foco do software que deverá ser desenvolvido é a administração de um capítulo, neste caso, mais especificamente o Capítulo Gama nº 730 da Ordem DeMolay, filiado ao Supremo Conselho da Ordem DeMolay para a República Federativa do Brasil. Tendo em vista que para sua administração não há nenhum sistema informatizado e tudo é controlado via papéis, o que causa perdas, dificuldade de rastreabilidade da informação e dificuldade para organização dos materiais. A solução de software deverá contemplar: cadastro básico dos dados dos membros, controle de frequência nas reuniões, controle financeiro, armazenagem documentos produzidos advindo de trabalhos ritualísticos, local para armazenagem de Ata de reunião, com template. Tendo em vista a atuação do sistema, podemos definir como usuários primários a diretoria do capítulo, bem como os membros de comissões ligados a um desses cargos. Os usuários secundários serão todos os demais membros do capítulo, os terciários seriam os pais dos membros.
 
 ##1.3 Definições, Acrônimos e Abreviações 
@@ -20,21 +20,21 @@ Capítulo - Local de reunião de membros. São empresas constituídas pela uniã
 
 ##2.1 Descrição do Problema
 
-|O problema de| Automatização da gestão do capitulo DeMoley|
+|O problema de| Automatização da gestão do capitulo DeMolay|
 |---|---|
-|afeta|Todos os membros do Capítulo DeMoley|
+|afeta|Todos os membros do Capítulo DeMolay|
 |cujo impacto é|A demora no registro da administração e uma dificuldade na visualização das informações|
 |uma boa solução seria|um sistema acessível para todos os membros que desse apoio aos cargos de responsáveis por registrar e disseminar as informações do capítulo|
 
 ##2.2 Sentença de Posição do Produto
 
-|Para|O capítulo DeMoley|
+|Para|O capítulo DeMolay|
 |---|---|
 |Que|Não possui uma maneira de automatizar a disseminação e registro da informação|
 |O DeManS|É um sistema de gestão|
 |que|Tornará integrado e eficiente a gestão do Capítulo|
 |Ao contrário do|método utilizado atualmente que é o uso de apenas material físico (papel)|
-|Nosso produto|Executa a tarefa de foma específica para o contexto DeMoley|
+|Nosso produto|Executa a tarefa de foma específica para o contexto DeMolay|
 
 #3. Descrições dos Envolvidos e dos Usuários
 
@@ -60,7 +60,7 @@ Capítulo - Local de reunião de membros. São empresas constituídas pela uniã
 
 ##3.3 Ambiente do Usuário
 
-No ambiente atual, os membros do capitulo DeMoley utilizam-se de registros manuais no papel. Esses processos podem ser encontrados [aqui.](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
+No ambiente atual, os membros do capitulo DeMolay utilizam-se de registros manuais no papel. Esses processos podem ser encontrados [aqui.](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 
 ##3.4 Principais Necessidades dos Usuários ou dos Envolvidos
 
@@ -94,3 +94,25 @@ A aplicação tem como objetivo ser uma ferramenta online, podendo ser acessada 
 #5. Recursos do Produto
 
 Os recursos do sistema foram descritos em formato de casos de uso, que pode ser encontrado [aqui](https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Casos-de-Uso).
+
+#6. Requisitos
+
+##6.1 Requisitos Funcionais
+
+[RF1] O sistema deve ter um registro com as informações básicas de um membro;
+
+[RF2] O sistema deve prover o controle de frequência dos membros ativos nas reuniões;
+
+[RF3] O sistema deve armazenar de maneira organizada os documentos gerados por comissões do capítulo;
+
+[RF4] O sistema deve apresentar aos membros cadastrados o plano de gestão e calendário de atividades criados pelo Mestre Conselheiro;
+
+[RF5] O sistema deve manter todo o fluxo de caixa de um capítulo;
+
+[RF6] O sistema deve manter o registro de visitantes nas reuniões do capítulo.
+
+##6.2 Requisitos não funcionais
+
+[RNF1] O sistema deve ser acessado por dispositivos com internet(computador, smartphone, tablet e notebook)
+
+[RNF2] O sistema deve se adequar a resoluções de 360px de largura e 1366px
