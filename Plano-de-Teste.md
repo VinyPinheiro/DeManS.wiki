@@ -6,7 +6,7 @@ Esta secção descreve o plano de teste do software DeMolay Mangement System. Os
 * Recomendar e descrever as estratégias de teste a serem empregadas.
 
 #2. Escopo
-Este Plano de Teste é aplicado ao teste de todos os requisitos do DeMolay Mangement System, conforme definido no Documento de Visão, Especificações de Caso de Uso e Especificação Suplementar, buscando uma cobertura extensiva do código fonte e sua interface.
+Este Plano de Teste é aplicado ao teste de todos os requisitos do DeMolay Management System, conforme definido no Documento de Visão, Especificações de Caso de Uso e Especificação Suplementar, buscando uma cobertura extensiva do código fonte e sua interface.
 
 #3. Requisitos do Teste
 
@@ -38,31 +38,11 @@ A lista a seguir identifica os itens que foram identificados como alvos do teste
 * Verificar Caso de Uso Visualizar Ata;
 * Verificar Caso de Uso Visualizar Histórico de Relatórios;
 
-#### Teste de Ciclo de Negócio
-
 #### Teste da Interface com o Usuário
 * Verificar a facilidade de navegação utilizando um conjunto de amostras de telas.
 
-#### Teste de Desempenho
-* Verificar o tempo de resposta para login;
-* Verificar o tempo de resposta para acesso ao Fluxo de Caixa.
-
-
-#### Teste de Carga
-*Verificar a resposta do sistema quando existir acessos simultâneos dos Membros;
-
 #### Teste de Segurança e Controle de Acesso
-* Verificar o Logon a partir de um PC local.
-* Verificar o Logon a partir de um PC remoto.
 * Verificar a segurança de Logon por meio de mecanismos de nome de usuário e senha.
-
-#### Teste de Failover / Recuperação
-
-#### Teste de Configuração
-
-#### Teste de Instalação
-#### Verificar instalação da parte servidor.
-#### Verificar instalação da parte cliente.
 
 # 4. Estratégia do Teste
 
@@ -73,82 +53,34 @@ As principais considerações para a estratégia de teste são as técnicas a se
 ###Teste de Integridade dos Dados e do Banco de Dados
 |Seção do Plano de Teste| Descrição|
 |---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
+|Objetivo do Teste:| Garantir que os métodos e processos de acesso ao banco de dados funcionam apropriadamente e sem corrupção dos dados.         |
+|Técnica:| 1.  Invocar cada método e processo de acesso ao banco de dados, alimentando cada um com dados ou requisições de dados válidos e inválidos.  2. O banco de dados para garantir que os dados foram populados como pretendido, que todos os eventos do banco de dados ocorreram apropriadamente, ou revisar os dados retornados para garantir que os dados corretos foram recuperados pelas razões corretas.        |
+|Critérios de Conclusão:| Todos os métodos e processos de acesso à base de dados funcionam como projetados e sem nenhuma corrupção de dados.          |
+|Considerações Especiais:| O teste pode necessitar de um ambiente de desenvolvimento ou drivers de SGBD para inserir ou modificar os dados diretamente nas base de dados.  |
 
 ###Teste do Sistema
 |Seção do Plano de Teste| Descrição|
 |---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Ciclo de Negócio
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
+|Objetivo do Teste:| Garantir a funcionalidade apropriada do alvo do teste, incluindo navegação, entrada de dados, processamento, e recuperação.|
+|Técnica:| Executar cada caso de uso, fluxo de caso de uso, usando dados válidos e inválidos, para verificar o seguinte: * Os resultados esperados ocorrem quando dados válidos são usados; * As mensagens de erro ou aviso apropriadas são exibidas quando dados inválidos são usados; * Cada regra de negócio é aplicada apropriadamente. |
+|Critérios de Conclusão:| * Todos os testes planejados foram executados.* Todos os defeitos identificados foram tratados. |
 |Considerações Especiais:|   |
 
 ###Teste da Interface com o Usuário
 |Seção do Plano de Teste| Descrição|
 |---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Desempenho
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Carga
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
+|Objetivo do Teste:|Verificar o seguinte: * A navegação através dos alvos de teste reflete as funções e os requisitos do negócio apropriadamente, incluindo janela-a-janela, campo-a-campo, e o uso de métodos de acesso (tecla tab, movimentos do mouse, teclas aceleradoras). * Objetos e características da janela, tais como menus, tamanho, posição, estado e foco conformam-se aos padrões.    |
+|Técnica:| Criar ou modificar os testes para cada janela para verificar a navegação e os estados de objeto apropriados para cada janela e objetos da aplicação. |
+|Critérios de Conclusão:| É verificado que cada janela permanece consistente com a versão de comparação ou dentro de padrões aceitáveis. |
 |Considerações Especiais:|   |
 
 ###Teste de Segurança e Controle de Acesso
 |Seção do Plano de Teste| Descrição|
 |---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Failover / Recuperação
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Configuração
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
-
-###Teste de Instalação
-|Seção do Plano de Teste| Descrição|
-|---|---|
-|Objetivo do Teste:|         |
-|Técnica:|                   |
-|Critérios de Conclusão:|    |
-|Considerações Especiais:|   |
+|Objetivo do Teste:|• Segurança do Nível de Aplicação:  Verifique que um ator pode acessar apenas aquelas funções ou dados para os quais o seu tipo de usuário tem permissão. • Segurança do Nível de Sistema:  Verifique que apenas aqueles atores com acesso ao sistema e aplicações têm permissão de acessá-los.     |
+|Técnica:| • Segurança do Nível de Aplicação:  Identifique e liste cada tipo de usuário e as funções ou dados para os quais cada tipo tem permissão. • Crie testes para cada tipo de usuário e verifique cada permissão criando transações específicos para cada tipo de usuário. • Modifique o tipo de usuário e repita os testes para os mesmos usuários. Em cada caso, verifique que funções ou dados adicionais estão corretamente disponíveis ou negados. |
+|Critérios de Conclusão:| Para cada tipo de ator conhecido as funções ou dados apropriados estão disponíveis, e todas as transações funcionam como esperado e rodam nos Testes de Função anteriores.   |
+|Considerações Especiais:|    |
 
 # 6. Ferramentas
 As seguintes ferramentas serão empregadas para o teste do sistema:
@@ -158,11 +90,10 @@ As seguintes ferramentas serão empregadas para o teste do sistema:
 |Gerenciamento de Teste                            |                         |             |
 |Controle de Defeitos                              |                         |             |
 |Teste Funcional                                   |                         |             |
-|Teste de Desempenho                               |                         |             |
 |Gerador de Perfil ou Monitor de Cobertura de Teste|                         |             | 
 |Outras Ferramentas de Teste                       |                         |             |
 |Gerenciamento de Projeto                          |                         |             |
-|Ferramentas de DBMS                               |                         |             |
+|Ferramenta de SGBD                                |  phpMyAdmin             | 4.6.4       |
 
 
 
