@@ -89,11 +89,11 @@ As seguintes ferramentas serão empregadas para o teste do sistema:
 |---|---|---|
 |Gerenciamento de Teste                            |                         |             |
 |Controle de Defeitos                              |                         |             |
-|Teste Funcional                                   |                         |             |
-|Gerador de Perfil ou Monitor de Cobertura de Teste|                         |             | 
-|Outras Ferramentas de Teste                       |                         |             |
-|Gerenciamento de Projeto                          |                         |             |
-|Ferramenta de SGBD                                |  phpMyAdmin             | 4.6.4       |
+|Teste Funcional                                   | Selenium                | 3.0.0       |
+|Gerador de Perfil ou Monitor de Cobertura de Teste| Cobertura               | 2.1.1       | 
+|Outras Ferramentas de Teste                       | JUnit                   |             |
+|Gerenciamento de Projeto                          | Google Drive            |             |
+|Ferramenta de SGBD                                | phpMyAdmin              | 4.6.4       |
 
 
 
