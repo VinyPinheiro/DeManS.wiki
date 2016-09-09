@@ -10,9 +10,10 @@
 ||Administrar|Criar, editar e excluir|
 |![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
 |![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo Gama|Capítulo Gama nº730 da Ordem DeMolay jurisdicionado ao Supremo Conselho da Ordem Demolay para a República Federativa do Brasil.|
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargoConselhoConsultivo.png)|CC|Conselho Consultivo|Maçons e Sêniors DeMolays que integram um conselho para acompanhar e auxiliar os membros de um capítulo.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/vote.png)|Escrutínio|Processo de votação que utiliza urna.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/person.png)|Irmão|quando dito por um membro da ordem é referência a outro demolay|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/presidente.png)|Presidente do Conselho Consultivo de um capítulo (PCC)||
+||Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e fraternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/senior.png)|Sênior|Membro da Ordem DeMolay que atingiu a maioridade (21 anos).|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/tia.png)|Tia|Quando dito por um membro da ordem é referência a mãe de outro demolay.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/tio.png)|Tio|Quando dito por um membro da ordem é referência ao pai de outro demolay ou algum maçom.|
@@ -23,7 +24,7 @@
 ##Órgãos Demolay
 |Sigla|Termo|Significado|
 |---|---|---|
-||Ordem Demolay|É uma ordem discreta de princípios filantrópicos, juvenis e fraternais para jovens de 12  à 21 anos incompletos do sexo masculino.|
+|![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
 |GCE|Grande Conselho Estadual|Orgão responsável pela regulamentação da ordem Demolay em cada estado.|
 |SC|Supremo Conselho|Órgãos que regulam a Ordem Demolay no Brasil.|
 |SCODB|Supremo Conselho da Ordem DeMolay para o Brasil|A primeira entidade máxima da Ordem Demolay no Brasil, mas não é reconhecida pelo Demolay Internacional|
@@ -39,4 +40,4 @@
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargoDiacono.png)|2D|Segundo Diácono|Responsável pela manutenção de materiais, preparação e organização da Sala Capitular para reuniões.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargo1e2Mordomo.png)|1M|Primeiro Mordomo|Responsável pela distribuição, manutenção e de guarda de patrimônio do Capítulo.|
 |![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargo1e2Mordomo.png)|2M|Segundo Mordomo|Responsável pela distribuição, manutenção e de guarda de patrimônio do Capítulo.|
-|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/cargoConselhoConsultivo.png)|CC|Conselho Consultivo||
+|![Cargo](https://github.com/VinyPinheiro/DeManS/blob/master/images/presidente.png)|PCC|Presidente do Conselho Consultivo de um capítulo|Cargo mais alto de um Conselho Consultivo.|
