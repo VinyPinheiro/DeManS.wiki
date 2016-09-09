@@ -1,3 +1,8 @@
+#Versão 3
+
+![Modelo de domínio](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/dominio_v3.png)
+Veja maior [aqui.](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/dominio_v3.png)
+
 #Versão 2
 
 ![Modelo de domínio](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/dominio_v2.png)
