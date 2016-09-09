@@ -24,7 +24,7 @@
 ##Órgãos Demolay
 |Sigla|Termo|Significado|
 |---|---|---|
-|![Lugar](https://github.com/VinyPinheiro/DeManS/blob/master/images/build.png)|Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
+||Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
 |GCE|Grande Conselho Estadual|Orgão responsável pela regulamentação da ordem Demolay em cada estado.|
 |SC|Supremo Conselho|Órgãos que regulam a Ordem Demolay no Brasil.|
 |SCODB|Supremo Conselho da Ordem DeMolay para o Brasil|A primeira entidade máxima da Ordem Demolay no Brasil, mas não é reconhecida pelo Demolay Internacional|
