@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da segunda iteração do projeto DeMans. **Esta interação compreende o intervalo: 03/09/2016 - 17/09/2016.** 
+Esse documento tem por objetivo mostrar o planejamento das atividades da segunda iteração do projeto DeMans. **Esta iteração compreende o intervalo: 03/09/2016 - 17/09/2016.** 
 
 ## 2. Plano da iteração
 
@@ -14,17 +14,27 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Documento de Arquitetura** 
 
+* **Especificação Suplementar** 
+
+* **Regras de Negócio - Mutabilidade** 
+
+* **Operações de Sistema** 
+
+* **Contrato de Operações** 
+
 * [**Especificação de caso de uso Fazer Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
 * [**Especificação de caso de uso Cadastrar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 * **Especificação de caso de uso Editar Membro**
 
-* [**Plano de gerência e configuração**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+* [**Plano de Gerência de Configuração**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
 * [**Implementação do caso de uso Login**](https://github.com/VinyPinheiro/DeManS)
 
 * [**Implementação do caso de uso Cadastrar membro**](https://github.com/VinyPinheiro/DeManS)
+
+* [**Implementação do caso de uso Editar membro**](https://github.com/VinyPinheiro/DeManS)
 
 ## 2. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
@@ -39,7 +49,7 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 
 ## 3. Casos de Uso
 
-* **Login**
+* **Efetuar Login**
 
 * **Cadastrar membro**
 
