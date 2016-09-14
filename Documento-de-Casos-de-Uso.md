@@ -47,4 +47,4 @@ UC18 - visualizar fluxo de caixa
 
 UC19 - visualizar Ata
 
-UC10 - Visualizar Históricos
+UC20 - Visualizar Históricos
