@@ -62,14 +62,14 @@ As principais considerações para a estratégia de teste são as técnicas a se
 |Seção do Plano de Teste| Descrição|
 |---|---|
 |Objetivo do Teste:| Garantir a funcionalidade apropriada do alvo do teste, incluindo navegação, entrada de dados, processamento, e recuperação.|
-|Técnica:| Executar cada caso de uso, fluxo de caso de uso, usando dados válidos e inválidos, para verificar o seguinte: * Os resultados esperados ocorrem quando dados válidos são usados; * As mensagens de erro ou aviso apropriadas são exibidas quando dados inválidos são usados; * Cada regra de negócio é aplicada apropriadamente. |
+|Técnica:| Executar cada caso de uso, fluxo de caso de uso, usando dados válidos e inválidos, para verificar o seguinte: 1. Os resultados esperados ocorrem quando dados válidos são usados; 2. As mensagens de erro ou aviso apropriadas são exibidas quando dados inválidos são usados; 3. Cada regra de negócio é aplicada apropriadamente. |
 |Critérios de Conclusão:| * Todos os testes planejados foram executados.* Todos os defeitos identificados foram tratados. |
 |Considerações Especiais:|   |
 
 ###Teste da Interface com o Usuário
 |Seção do Plano de Teste| Descrição|
 |---|---|
-|Objetivo do Teste:|Verificar o seguinte: * A navegação através dos alvos de teste reflete as funções e os requisitos do negócio apropriadamente, incluindo janela-a-janela, campo-a-campo, e o uso de métodos de acesso (tecla tab, movimentos do mouse, teclas aceleradoras). * Objetos e características da janela, tais como menus, tamanho, posição, estado e foco conformam-se aos padrões.    |
+|Objetivo do Teste:|Verificar o seguinte: 1. A navegação através dos alvos de teste reflete as funções e os requisitos do negócio apropriadamente, incluindo janela-a-janela, campo-a-campo, e o uso de métodos de acesso (tecla tab, movimentos do mouse, teclas aceleradoras). 2. Objetos e características da janela, tais como menus, tamanho, posição, estado e foco conformam-se aos padrões.    |
 |Técnica:| Criar ou modificar os testes para cada janela para verificar a navegação e os estados de objeto apropriados para cada janela e objetos da aplicação. |
 |Critérios de Conclusão:| É verificado que cada janela permanece consistente com a versão de comparação ou dentro de padrões aceitáveis. |
 |Considerações Especiais:|   |
@@ -87,12 +87,9 @@ As seguintes ferramentas serão empregadas para o teste do sistema:
 
 | Quesito                                          | Ferramenta              | Versão      |    
 |---|---|---|
-|Gerenciamento de Teste                            |                         |             |
-|Controle de Defeitos                              |                         |             |
-|Teste Funcional                                   | Selenium                | 3.0.0       |
+|Teste Funcional                                   | Selenium (Web) ou Marathon (Java Swing) | 3.0.0       |
 |Gerador de Perfil ou Monitor de Cobertura de Teste| Cobertura               | 2.1.1       | 
-|Outras Ferramentas de Teste                       | JUnit                   |             |
-|Gerenciamento de Projeto                          | Google Drive            |             |
+|Outras Ferramentas de Teste                       | JUnit                   | 4.12        |
 |Ferramenta de SGBD                                | phpMyAdmin              | 4.6.4       |
 
 

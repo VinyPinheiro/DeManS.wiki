@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 
-Esse documento tem por objetivo mostrar o planejamento das atividades da terceira iteração do projeto DeMans. **Esta interação compreende o intervalo: 18/09/2016 - 02/10/2016.** 
+Esse documento tem por objetivo mostrar o planejamento das atividades da terceira iteração do projeto DeMans. **Esta iteração compreende o intervalo: 18/09/2016 - 02/10/2016.** 
 
 ## 2. Plano da iteração
 
