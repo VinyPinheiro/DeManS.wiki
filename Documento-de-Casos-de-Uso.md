@@ -19,30 +19,32 @@ UC04 - Administrar Ata
 
 UC05 - Administrar frequência
 
-UC06 - Administrar Fluxo de caixa
+UC06 - Registrar Entrada de caixa
 
-UC07 - Administrar arquivos de instrução e trabalhos ritualísticos
+UC07 - Registrar Saída de caixa
 
-UC08 - Administrar agenda
+UC08 - Administrar arquivos de instrução e trabalhos ritualísticos
 
-UC09 - Administrar planejamento
+UC09 - Administrar agenda
 
-UC10 - Controlar sindicâncias
+UC10 - Administrar planejamento
 
-UC11 - Administrar relatórios de comissão
+UC11 - Controlar sindicâncias
 
-UC12 - visualizar agenda
+UC12 - Administrar relatórios de comissão
 
-UC13 - visualizar plano de gestão
+UC13 - visualizar agenda
 
-UC14 - visualizar relatórios de comissão
+UC14 - visualizar plano de gestão
 
-UC15 - Visualizar dados de membros
+UC15 - visualizar relatórios de comissão
 
-UC16 - Visualizar arquivos ritualísticos
+UC16 - Visualizar dados de membros
 
-UC17 - visualizar fluxo de caixa
+UC17 - Visualizar arquivos ritualísticos
 
-UC18 - visualizar Ata
+UC18 - visualizar fluxo de caixa
 
-UC19 - Visualizar Históricos
+UC19 - visualizar Ata
+
+UC10 - Visualizar Históricos
