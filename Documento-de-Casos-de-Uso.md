@@ -1,6 +1,6 @@
 Diagrama de atores
-![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v1.png)
-[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v1.png)
+![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
+[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
 
 Diagrama de caso de uso
 
