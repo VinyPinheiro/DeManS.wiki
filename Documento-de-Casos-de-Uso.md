@@ -4,10 +4,8 @@ Diagrama de atores
 
 Diagrama de caso de uso
 
-![diagrama de caso de uso](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v2.png)
-[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v2.png)
-
-[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v1.jpg)
+![diagrama de caso de uso](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)
+[Versão 3](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)
 
 ##LISTA E PRIORIZAÇÃO DE CASOS DE USO
 
@@ -15,7 +13,7 @@ Diagrama de caso de uso
 
 [UC02 - Fazer Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
-UC03 - Administrar membro
+UC03 - Editar membro
 
 UC04 - Administrar Ata
 
