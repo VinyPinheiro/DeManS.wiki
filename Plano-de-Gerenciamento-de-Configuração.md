@@ -64,3 +64,16 @@ Os nomes dos commits devem ser relevantes ao conteúdo inserido ou retirado do r
 ###4.2 Solicitação de Mudanças
 Deve seguir o tópico 4.1 e no conteúdo do _commit_ deve haver o código da _issue_ gerado pelo github
 > Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
+
+##5. Ferramentas
+
+|Ferramenta   |Descrição                                                                             |
+|-------------|--------------------------------------------------------------------------------------|  
+|Eclipse Neon | IDE utilizada para para desenvolver a aplicação                                      |
+|MySql 5.5    | Base de dados do sistema                                                             |
+|JSE 1.8      | Compilador Java                                                                      |
+|maven        | Configuração de dependências do software                                             |
+|TomCat 7     | Servidor do software                                                                 |
+|Travis CI    | Integração Contínua                                                                  |
+|WhatsApp     | Comunicação da Equipe                                                                |
+|Google Drive | Armazenamento de material de apoio à equipe                                          |
