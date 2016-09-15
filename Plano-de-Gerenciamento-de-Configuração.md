@@ -31,6 +31,14 @@ O versionamento dos artefatos será feito exclusivamente pelo próprio github, o
 
 ###2.4 Baseline do Projeto
 
+A baseline será gerada a cada fim de interação do projeto, tendo assim um incremento no numero da versão do sistema `1.0`, no caso de atualizações e correções de erros em versões passadas, deve-se utilizar o código da versão anterior sendo que o digito após o "ponto" deve ser acrescido um `1.1`.
+
 ###2.5 Branches
+Essa seção determina as políticas de branchs utilizada no processo.
+
+* Só poderá ser criadas branchs relacionadas a casos de usos à serem implementados;
+* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>`
+Obs.: Se o nome do caso de uso conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
+ 
 
 ##3. Controle de Configuração
