@@ -67,6 +67,7 @@ Deve seguir o tópico 4.1 e no conteúdo do _commit_ deve haver o código da _is
 
 ##5. Ferramentas
 A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do DeManS.
+
 |Ferramenta   |Descrição                                                                             |
 |-------------|--------------------------------------------------------------------------------------|  
 |Eclipse Neon | IDE utilizada para para desenvolver a aplicação                                      |
