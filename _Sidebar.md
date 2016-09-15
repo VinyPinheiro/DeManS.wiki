@@ -13,7 +13,7 @@
 * [Modelagem de Processo](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 
 ### Especificação de Caso de Uso
-* [UC01](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+* [UC01 - Cadastrar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 * [UC02 - Efetuar Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 ###Documentos de Projeto
