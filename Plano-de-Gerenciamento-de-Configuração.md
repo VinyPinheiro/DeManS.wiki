@@ -42,3 +42,14 @@ Obs.: Se o nome do caso de uso conter espaços, estes devem ser substituídos po
  
 
 ##3. Controle de Configuração
+
+###3.1 Controle de Mudanças
+As solicitações de mudanças devem ser criadas através de _issues_ disponibilizadas neste repositório. Deve ser criada uma _milestone_ com o título `<SCXX>`, a descrição deve conter a informação de quais casos de uso essa _milestone_ irá afetar e deve haver uma data limite para conclusão.
+
+Após a criação da _milestone_, deve ser criado uma _issue_ para cada solicitação de alteração. Cada _issue_ deve ter um título simples que dite a mudança, na descrição deve haver:
+* Data da Solicitação
+* Data da Aprovação
+* Quem aprovou a alteração
+* Especificação da alteração 
+
+A _issue_ deve ser ligada a sua _milestone_.O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
