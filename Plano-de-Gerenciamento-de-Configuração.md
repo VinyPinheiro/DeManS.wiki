@@ -66,7 +66,7 @@ Deve seguir o tópico 4.1 e no conteúdo do _commit_ deve haver o código da _is
 > Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
 
 ##5. Ferramentas
-
+A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do DeManS.
 |Ferramenta   |Descrição                                                                             |
 |-------------|--------------------------------------------------------------------------------------|  
 |Eclipse Neon | IDE utilizada para para desenvolver a aplicação                                      |
@@ -76,4 +76,4 @@ Deve seguir o tópico 4.1 e no conteúdo do _commit_ deve haver o código da _is
 |TomCat 7     | Servidor do software                                                                 |
 |Travis CI    | Integração Contínua                                                                  |
 |WhatsApp     | Comunicação da Equipe                                                                |
-|Google Drive | Armazenamento de material de apoio à equipe                                          |
+|Google Drive | Armazenamento do material de apoio à equipe                                          |
