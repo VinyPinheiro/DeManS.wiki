@@ -61,9 +61,7 @@ As questões, derivadas dos objetivos, são perguntas que atendem as necessidade
 Através da definição das métricas do projeto, tem-se a seguinte matriz de rastreabilidade:
 ![Matriz Rastreabilidade de Medição (O1)](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/matrizRastreabilidadeMedicao_O1.JPG)
 
-## 6. Referências
-
-#5. Referências
+#3. Referências
 
 [1] Mill, Everald E. **Software Métrics**. SEI - Carnegie Mellon University, 1988. [Link](http://www.sei.cmu.edu/reports/88cm012.pdf)
 
