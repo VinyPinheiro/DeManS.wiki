@@ -1,4 +1,4 @@
-[Contratos de Operação](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/contratosOperacao.png)
+![Contratos de Operação](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/contratosOperacao.PNG)
 
 ##Definição 
 Um contrato especifica o comportamento esperado para uma operação correspondente a um evento do sistema. Contratos de operação são uma forma de descrever as mudanças nos objetos de domínio, devido a alterações em objetos de domínio durante a execução de um caso de uso. 
