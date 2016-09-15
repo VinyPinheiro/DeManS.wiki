@@ -21,10 +21,10 @@ Os únicos artefatos que podem ter abreviação são os `Casos de Uso`. Nesse ca
 
 ###2.2 Localização dos Artefatos
 Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria. As categorias são:
-*Contexto: Artefatos que definam o contexto do Software
-*Documentos de análise: Artefatos para análise que modelam o problema e definem o domínio.
-*Especificação de Caso de Uso: Artefatos de Especificações de caso de uso(UCXX).
-*Documentos de Projeto: Artefatos que modelam o problema e os padrões para as atividades de criação.
+* Contexto: Artefatos que definam o contexto do Software
+* Documentos de análise: Artefatos para análise que modelam o problema e definem o domínio.
+* Especificação de Caso de Uso: Artefatos de Especificações de caso de uso(UCXX).
+* Documentos de Projeto: Artefatos que modelam o problema e os padrões para as atividades de criação.
 
 ###2.3 Versão dos Artefatos
 O versionamento dos artefatos será feito exclusivamente pelo próprio github, onde cada alteração deve ser feita direto no artefato na wiki. 
