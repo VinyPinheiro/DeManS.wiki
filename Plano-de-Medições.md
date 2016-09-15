@@ -32,38 +32,34 @@ Para escolher as métricas do contexto do Wikilegis mobile foi feito um plano GQ
 Baseado na visão Top-Down de objetivos, questões e métricas, para conseguir atingir o caminho para a definição e interpretação, uma matriz de rastreabilidade vertical e horizontal foi criada. 
 Os objetivos são os primeiros elementos da matriz representados pela letra "O" em maiúsculo, as questões definidas são os segundos elementos da matriz representados pela letra "Q" em maiúsculo, e as métricas são os terceiros e últimos elementos representados pela letra "M" em maiúsculo.
 
-## 2.2 Objetivos Estratégicos
+## 2.2. Objetivos Estratégicos
 A coleta e análise de métricas relacionadas ao projeto DeMans tem como objetivo garantir o sucesso da aplicação e da entrega.
 
-### 2.2.1 Garantir qualidade de código
-![Abstraction sheet O1](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/AbstractionSheet_medicao_O1.JPG)
+### 2.2.1. Garantir qualidade de código
 
-### 2.2.2 Garantir a completude do escopo
-![Abstraction sheet O2](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/AbstractionSheet_medicao_O2.JPG)
+|Analisar|código|
+|:---:|:---:|
+|Com o propósito de|melhorar|
+|Com respeito a|Manutenibilidade do software|
+|Sobre o ponto de vista do|desenvolvedor|
+|No contexto do |projeto DeMans|
 
 ## 2.3. Questões
 As questões, derivadas dos objetivos, são perguntas que atendem as necessidades dos objetivos por informação. A partir das respostas dessas perguntas e da analise das mesmas os objetivos podem ser alcançados. 
 
-**_Abstraction sheet_**
-
 **Sobre a qualidade interna do software (O.1)**
-|**Foco na Qualidade** 
+
+|||
+|---|---|
+|**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/> **- Q.1.2** O produto é confiável?|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
+|**Hipótese de baseline** <br/> - 30% de cobertura de teste até a primeira release; <br/> - 90% de cobertura de teste até a segunda release; <br/>Falta de coesão <br/> - 0 - 2 de acoplamento;|**Impacto das hipóteses de base line**<br/> - Baixa qualidade do produto de software;<br/> - Baixa manutenibilidade.|
 
 ## 2.4. Métricas
-Medida é a quantificação de dados em um padrão e qualidade aceitáveis (exatidão, completude, consistência, temporalidade). O processo de medição de software auxilia a identificação de pontos positivos e falhos do projeto, na tomada de decisão baseada em fatos e a prever melhor a entrega de produtos, assim como no ciclo da melhoria de processo. Nesse documento são apresentadas as especificações das medições e a definição de indicadores a partir das medições especificadas.
 
-### 2.4.1 Complexidade Ciclomática
-### 2.4.2 Cobertura de Testes
-### 2.4.3 Duplicação de Código
-### 2.4.4 Duração do Projeto
-### 2.4.5 Casos de Uso feitos
+
 
 Através da definição das métricas do projeto, tem-se a seguinte matriz de rastreabilidade:
 ![Matriz Rastreabilidade de Medição (O1)](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/matrizRastreabilidadeMedicao_O1.JPG)
-
-
-## 5. Indicadores
-
 
 ## 6. Referências
 
