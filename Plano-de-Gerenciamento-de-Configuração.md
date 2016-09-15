@@ -36,20 +36,31 @@ A baseline será gerada a cada fim de interação do projeto, tendo assim um inc
 ###2.5 Branches
 Essa seção determina as políticas de branchs utilizada no processo.
 
-* Só poderá ser criadas branchs relacionadas a casos de usos à serem implementados;
-* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>`
-Obs.: Se o nome do caso de uso conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
+* Só poderá ser criadas branchs relacionadas a casos de usos à serem implementados ou para mudanças no sistema;
+* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>` ou `sc<número da _milestone_>_<número da issue>_<nome da _issue_>`
+Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
  
 
-##3. Controle de Configuração
+##3. Controle de Mudança
 
-###3.1 Controle de Mudanças
+###3.1 Milestones
 As solicitações de mudanças devem ser criadas através de _issues_ disponibilizadas neste repositório. Deve ser criada uma _milestone_ com o título `<SCXX>`, a descrição deve conter a informação de quais casos de uso essa _milestone_ irá afetar e deve haver uma data limite para conclusão.
 
+###3.2 Issues
 Após a criação da _milestone_, deve ser criado uma _issue_ para cada solicitação de alteração. Cada _issue_ deve ter um título simples que dite a mudança, na descrição deve haver:
 * Data da Solicitação
 * Data da Aprovação
 * Quem aprovou a alteração
 * Especificação da alteração 
 
-A _issue_ deve ser ligada a sua _milestone_.O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
+A _issue_ deve ser ligada a sua _milestone_. O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
+
+##4. Commits
+
+###4.1 Casos de uso
+Os nomes dos commits devem ser relevantes ao conteúdo inserido ou retirado do repositório. Devem ser inscritos em língua Inglesa e conteúdo significativo, suficiente para identificação do que e onde houve alteração de código.
+> Exemplo: ` git commit -m "Added first list of mailing lists in manage subscriptions"`
+
+###4.2 Solicitação de Mudanças
+Deve seguir o tópico 4.1 e no conteúdo do _commit_ deve haver o código da _issue_ gerado pelo github
+> Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
