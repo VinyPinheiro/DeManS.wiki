@@ -12,7 +12,7 @@ CC - Conselho Consultivo
 Não há
 
 ### Pós-Condição:
-Abrir a tela de login.
+Exibir mensagem [M4] e abrir a tela de login.
 
 ### Regra de Negócio (Campos e Validação):
 
@@ -41,25 +41,25 @@ Abrir a tela de login.
 [RN3] A senha e a confirmação de senha devem ser iguais.
 
 ### Fluxo Principal:
-1. CC acessa o sistema para se cadastrar;
-1. CC clica no tópico de cadastro;
-1. CC preenche todos os campos obrigatórios;
-1. Clicar em enviar;
-1. [M4].
+* CC acessa o sistema para se cadastrar;
+* CC clica no tópico de cadastro;
+* CC preenche todos os campos obrigatórios;
+* Clicar em enviar;
+* [M4].
 
 ### Fluxo Alternativo 
-##Fluxo alternativo 1[FA1]:
+####Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
 * Clicar em enviar;
 * [M1].
 
-##Fluxo alternativo 2[FA2]:
+####Fluxo alternativo 2[FA2]:
 * Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M2].
 
-##Fluxo alternativo 3[FA3]:
+####Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
