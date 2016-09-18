@@ -24,9 +24,10 @@ Abrir a janela inicial do sistema.
 ### Fluxo Principal: 
 * O sistema solicita ID e senha ao ator CC;
 * O CC informa seu ID;
-* O CC informa a senha cadastrada.
-* Os dados são validados no banco de dados do sistema.
-* O acesso ao sistema é liberado.
+* O CC informa a senha cadastrada;
+* Os dados são validados no banco de dados do sistema;
+* O acesso ao sistema é liberado;
+* A janela inicial do sistema é iniciada;
 * O caso de uso é encerrado.	
 
 ### Fluxos Alternativos
