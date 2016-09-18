@@ -45,6 +45,7 @@ Exibir mensagem [M4] e abrir a tela de login.
 * CC clica no tópico de cadastro;
 * CC preenche todos os campos obrigatórios;
 * Clicar em enviar;
+* Dados foram salvos no banco de dados;
 * [M4].
 
 ### Fluxo Alternativo 
@@ -65,9 +66,18 @@ Exibir mensagem [M4] e abrir a tela de login.
 * Clicar em enviar;
 * [M3].
 
+####Fluxo alternativo 4[FA4]:
+* CC acessa o sistema para se cadastrar;
+* CC clica no tópico de cadastro;
+* CC preenche todos os campos obrigatórios;
+* Clicar em enviar;
+* Dados não foram salvos no banco de dados;
+* [M5].
+
 ###Mensagem: 
 
 * [M1] Preencha os campos obrigatórios.
 * [M2] Senha muito fraca.
 * [M3] Senhas diferem.
-* [M4] Cadastro enviado para aprovação
+* [M4] Cadastro enviado para aprovação.
+* [M5] Ocorreu um erro inesperado e seu cadastro não foi concluído. Tente novamente! 
