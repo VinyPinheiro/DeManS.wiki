@@ -26,7 +26,8 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * [**Especificação de caso de uso Cadastrar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
-* **Especificação de caso de uso Editar Membro**
+* [**Especificação de caso de uso Editar Membro**]
+(https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)
 
 * [**Plano de Gerência de Configuração**](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
