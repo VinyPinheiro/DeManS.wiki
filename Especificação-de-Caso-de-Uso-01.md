@@ -75,6 +75,7 @@ Exibir mensagem [M4] e abrir a tela de login.
 * Clicar em enviar;
 * Dados não foram salvos no banco de dados;
 * [M5].
+* O sistema retorna à pagina de login
 
 ###Mensagem: 
 
