@@ -1,4 +1,3 @@
-# Especificação de Caso de Uso
 ## UC01 - Cadastrar Membro
 
 ***
