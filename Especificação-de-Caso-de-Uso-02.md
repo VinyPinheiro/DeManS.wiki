@@ -1,27 +1,27 @@
 # Especificação de Caso de Uso
-## UC02 - Fazer Login
+##1. UC02 - Fazer Login
 
 ***
-### Descrição:
+###2. Descrição:
 Valida a autenticação do membro mediante consulta do ID de usuário e senha cadastrados previamente no sistema.
 
-### Atores:
+###3. Atores:
 CC - Conselho Consultivo.
 
-### Precondição:
+###4. Precondição:
 O cadastro deve ter sido previamente realizado e aprovado. 
 
-### Pós-Condição:
+###5. Pós-Condição:
 Abrir a janela inicial do sistema.
 
-### Regra de Negócio (Campos e Validação):
+###6. Regra de Negócio (Campos e Validação):
 
 | **Campo** | **Tipo** | **Obrigatoriedade[RN1]** | **Valor** |
 |---|---|---|---|
 |ID|Inteiro|Sim||
 |Senha|Password (de 6 a 20 caracteres)|Sim||
 
-### Fluxo Principal: 
+###7. Fluxo Principal: 
 * O sistema solicita ID e senha ao ator CC;
 * O CC informa seu ID;
 * O CC informa a senha cadastrada;
@@ -30,25 +30,25 @@ Abrir a janela inicial do sistema.
 * A janela inicial do sistema é iniciada;
 * O caso de uso é encerrado.	
 
-### Fluxos Alternativos
-####Fluxo alternativo 1[FA1]:
+###8. Fluxos Alternativos
+####8.1. Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
 * Clicar em enviar;
 * [M1].
 
-####Fluxo alternativo 2[FA2]:
+####8.2. Fluxo alternativo 2[FA2]:
 * Preencher o campo “ID” incorretamente;
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M2].
 
-####Fluxo alternativo 3[FA3]:
+####8.3. Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente da cadastrada no banco de dados;
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M2].
 
-###Mensagem: 
+###9. Mensagem: 
 
 * [M1] Preencha os campos obrigatórios.
 * [M2] ID e/ou senha inválido.
