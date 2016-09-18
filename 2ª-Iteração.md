@@ -22,9 +22,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 * **Contrato de Operações** 
 
-* [**Especificação de caso de uso Fazer Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+*  [**Especificação de caso de uso Cadastrar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
 
-* [**Especificação de caso de uso Cadastrar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
+*[**Especificação de caso de uso Fazer Login**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
 * [**Especificação de caso de uso Editar Membro**]
 (https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)
