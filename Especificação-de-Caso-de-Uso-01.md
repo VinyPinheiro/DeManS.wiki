@@ -46,7 +46,9 @@ Exibir mensagem [M4] e abrir a tela de login.
 * CC preenche todos os campos obrigatórios;
 * Clicar em enviar;
 * Dados foram salvos no banco de dados;
-* [M4].
+* [M4];
+* O sistema retorna a página de login;
+* O caso de uso é encerrado.
 
 ### Fluxos Alternativos 
 ####Fluxo alternativo 1[FA1]:
