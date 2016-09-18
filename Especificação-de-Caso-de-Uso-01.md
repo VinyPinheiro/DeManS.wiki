@@ -48,7 +48,7 @@ Exibir mensagem [M4] e abrir a tela de login.
 * Dados foram salvos no banco de dados;
 * [M4].
 
-### Fluxo Alternativo 
+### Fluxos Alternativos 
 ####Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
 * Clicar em enviar;
