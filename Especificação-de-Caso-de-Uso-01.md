@@ -6,7 +6,7 @@
 Criar um perfil com o armazenamento de dados pessoais. 
 
 ### Atores:
-CC
+CC - Conselho Consultivo
 
 ### Precondição:
 Não há
@@ -20,7 +20,7 @@ Abrir a tela de login.
 |---|---|---|---|
 |ID|Inteiro|Sim||
 |Nome|String (100 caracteres)|Sim|||
-|Data de nascimento|Date|Sim|Mascara: xx/xx/xxxxx|
+|Data de nascimento|Date|Sim|Mascara: dia/mês/ano|
 |Senha|Password (de 6 a 20 caracteres)|Sim||
 |Confirmação de senha|Password (de 6 a 20 caracteres)|Sim||
 |Cidade|String (50 caracteres) |Sim||
@@ -32,6 +32,7 @@ Abrir a tela de login.
 |Complemento|String (50 caracteres) |Não||
 |Telefone|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
 |Telefone dos pais|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
+|Email|String(50 caracteres)|Sim|xxxxxxx@xxxxx.xxx|
 |Grau|SelectBox|Não|Iniciático ou Demolay ou -----|
 |Situação|SelectBox|Sim|Demolay Ativo ou Sênior Demolay ou Demoley Irregular ou Demolay Inativo ou Maçom|
 
@@ -40,23 +41,25 @@ Abrir a tela de login.
 [RN3] A senha e a confirmação de senha devem ser iguais.
 
 ### Fluxo Principal:
-* Preencher todos os campos obrigatórios;
-* Clicar em enviar;
-* [M4]
+1. CC acessa o sistema para se cadastrar;
+1. CC clica no tópico de cadastro;
+1. CC preenche todos os campos obrigatórios;
+1. Clicar em enviar;
+1. [M4].
 
-### Fluxo Alternativo
-* Fluxo alternativo 1[FA1]:
+### Fluxo Alternativo 
+##Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
 * Clicar em enviar;
 * [M1].
 
-Fluxo alternativo 2[FA2]:
+##Fluxo alternativo 2[FA2]:
 * Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M2].
 
-Fluxo alternativo 3[FA3]:
+##Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
@@ -67,4 +70,4 @@ Fluxo alternativo 3[FA3]:
 * [M1] Preencha os campos obrigatórios.
 * [M2] Senha muito fraca.
 * [M3] Senhas diferem.
-* [M4] Cadastro enviado para para aprovação
+* [M4] Cadastro enviado para aprovação
