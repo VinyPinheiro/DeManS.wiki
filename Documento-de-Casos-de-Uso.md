@@ -13,7 +13,7 @@ Diagrama de caso de uso
 
 [UC02 - Fazer Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 
-UC03 - Editar membro
+[UC03 - Editar membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)
 
 UC04 - Administrar Ata
 
