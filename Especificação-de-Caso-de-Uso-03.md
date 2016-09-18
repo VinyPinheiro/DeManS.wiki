@@ -1,4 +1,3 @@
-#Especificação de Caso de Uso
 ##UC03 - Editar Membro
 ###1. Descrição:
 Edita os dados de um Membro cadastrado no sistema.
