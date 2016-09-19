@@ -1,7 +1,7 @@
 O diagrama a seguir compreende o fluxo de ação do ator "Conselho Consultivo" executando os casos de uso:
 
 * UC01 - Cadastrar Membro
-* UC02 - Login
+* UC02 - Fazer Login
 
 ![Diagrama de sequência do sistema 04](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/SSD_CC04_v1.png)
 [Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/SSD_CC04_v1.png)
