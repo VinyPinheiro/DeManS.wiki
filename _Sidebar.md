@@ -8,8 +8,6 @@
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
 * [Modelo de Domínio](https://github.com/VinyPinheiro/DeManS/wiki/Modelo-de-dom%C3%ADnio)
 * [Diagrama de Sequência do Sistema](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-sequ%C3%AAncia-do-sistema)
-* [Plano de Medições](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
-* [Plano de Teste](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
 * [Modelagem de Processo](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 
 ### Especificação de Caso de Uso
@@ -20,3 +18,7 @@
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
 * [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contrato-de-Opera%C3%A7%C3%A3o)
 * [Plano de Gerência e Configuração](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+
+###Documentos de Gerenciamento
+* [Plano de Medições](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Medi%C3%A7%C3%B5es)
+* [Plano de Teste](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Teste)
