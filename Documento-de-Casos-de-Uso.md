@@ -22,7 +22,7 @@ O diagrama de caso de uso descreve as funcionalidades proposta pelo sistema a se
 |---|---|
 |[Versão 3](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)| Iolane Andrade|
 |[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v2.png)| Iolane Andrade|
-|[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v1.png)| Iolane Andrade|
+|[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v1.jpg)| Vinícius Carvalho|
 
 
 ##PRIORIZAÇÃO DE CASOS DE USO
