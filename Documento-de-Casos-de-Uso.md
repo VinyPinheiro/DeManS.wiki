@@ -1,50 +1,51 @@
-Diagrama de atores
+##Diagrama de atores
+####Versão 3.0
+O ator especifica um papel executado por um usuário ou outro sistema que interage com o assunto (sistema). O Ator deve ser externo ao sistema. Um ator deve ter associações exclusivamente para casos de uso, componentes ou classes a exceção que um ator possa herdar o papel de outro. Um ator é representado por um boneco (stick man).
 ![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
-[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
+|Versões|Responsável|
+|---|---|
+|[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)| Iolane Andrade|
+|[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v1.png)| Iolane Andrade|
 
-Diagrama de caso de uso
-
+##Diagrama de caso de uso
+####Versão 4.0
+O diagrama de caso de uso descreve as funcionalidades proposta pelo sistema a ser projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema. Segundo Ivar Jacobson, podemos dizer que um caso de uso é um "documento narrativo que descreve a sequência de eventos de um ator que usa um sistema para completar um processo". Um caso de uso representa uma unidade discreta da interação entre um usuário (humano ou máquina) e o sistema. 
 ![diagrama de caso de uso](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)
-[Versão 3](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)
+|Versões|Responsável|
+|---|---|
+|[Versão 3](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)| Iolane Andrade|
+|[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v2.png)| Iolane Andrade|
+|[Versão 1](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v1.png)| Iolane Andrade|
 
-##LISTA E PRIORIZAÇÃO DE CASOS DE USO
 
-[UC01 - Cadastrar membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
+##PRIORIZAÇÃO DE CASOS DE USO
+|#|Identicador|Caso de Uso|Predecessores|
+|---|---|---|---|
+|_1_|UC01|[Cadastrar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)||
+|_2_|UC02|[Fazer Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)|1|
+|_3_|UC11|[Aprovar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-11)|2|
+|_4_|UC03|[Editar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)|3|
+|_5_|UC16|[Visualizar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-16)|1|
+|_6_|UC21|[Administrar Nominata](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-21)|2|
+|_7_|UC22|[Visualizar Nominata](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-22)|6|
+|_8_|UC04|Administrar Ata|6|
+|_9_|UC19|Visualizar Ata|8|
+|_10_|UC05|Administrar Frequência|8|
+|_11_|UC23|Visualizar Frequência|10|
+|_12_|UC06|Registrar Entrada de Caixa|6|
+|_13_|UC07|Registrar Saída de Caixa|6|
+|_14_|UC18|Visualizar Fluxo de Caixa|12,13|
+|_15_|UC08|Administrar arquivos de instrução e trabalhos ritualísticos|6|
+|_16_|UC17|Visualizar Arquivos Ritualísticos|15|
+|_17_|UC12|Administrar Relatórios de Comissão|6|
+|_18_|UC15|Visualizar Relatórios de Comissão|17|
+|_19_|UC20|Visualizar Histórico de Relatório de Comissão|17|
+|_20_|UC09|Administrar Agenda|6|
+|_21_|UC13|Visualizar Agenda|20|
+|_22_|UC10|Administrar Planejamento de Gestão|6|
+|_23_|UC14|Visualizar Plano de Gestão|22|
 
-[UC02 - Fazer Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
-
-[UC03 - Editar membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)
-
-UC04 - Administrar Ata
-
-UC05 - Administrar frequência
-
-UC06 - Registrar Entrada de caixa
-
-UC07 - Registrar Saída de caixa
-
-UC08 - Administrar arquivos de instrução e trabalhos ritualísticos
-
-UC09 - Administrar agenda
-
-UC10 - Administrar planejamento
-
-UC11 - Controlar sindicâncias
-
-UC12 - Administrar relatórios de comissão
-
-UC13 - visualizar agenda
-
-UC14 - visualizar plano de gestão
-
-UC15 - visualizar relatórios de comissão
-
-UC16 - Visualizar dados de membros
-
-UC17 - Visualizar arquivos ritualísticos
-
-UC18 - visualizar fluxo de caixa
-
-UC19 - visualizar Ata
-
-UC20 - Visualizar Históricos
+|Versões|Responsável|
+|---|---|
+|Versão 1| Lucas Brilhante|
+|Versão 2| Vinícius Carvalho|
