@@ -2,6 +2,7 @@
 ####Versão 3.0
 O ator especifica um papel executado por um usuário ou outro sistema que interage com o assunto (sistema). O Ator deve ser externo ao sistema. Um ator deve ter associações exclusivamente para casos de uso, componentes ou classes a exceção que um ator possa herdar o papel de outro. Um ator é representado por um boneco (stick man).
 ![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
+
 |Versões|Responsável|
 |---|---|
 |[Versão 2](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)| Iolane Andrade|
@@ -11,6 +12,7 @@ O ator especifica um papel executado por um usuário ou outro sistema que intera
 ####Versão 4.0
 O diagrama de caso de uso descreve as funcionalidades proposta pelo sistema a ser projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema. Segundo Ivar Jacobson, podemos dizer que um caso de uso é um "documento narrativo que descreve a sequência de eventos de um ator que usa um sistema para completar um processo". Um caso de uso representa uma unidade discreta da interação entre um usuário (humano ou máquina) e o sistema. 
 ![diagrama de caso de uso](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)
+
 |Versões|Responsável|
 |---|---|
 |[Versão 3](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/useCase_v3.png)| Iolane Andrade|
