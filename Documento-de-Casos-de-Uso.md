@@ -1,11 +1,11 @@
-(https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/DocumentoCasoUso.PNG)
+![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/DocumentoCasoUso.PNG)
 
 Este documento tem como objetivo fornecer uma diagramação do sistema DeMans, abrangendo casos de uso com envolvimentos dos atores do sistema. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a definição de requisitos ao desenvolvimento propriamente dito. Os detalhes de como o DeMans satisfará essas necessidades são descritos neste caso de uso e nas futuras especificações suplementares.
 
 ##Diagrama de atores
-####Versão 2.0
+####Versão 3.0
 O ator especifica um papel executado por um usuário ou outro sistema que interage com o assunto (sistema). O Ator deve ser externo ao sistema. Um ator deve ter associações exclusivamente para casos de uso, componentes ou classes a exceção que um ator possa herdar o papel de outro. Um ator é representado por um boneco (stick man).
-![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v2.png)
+![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/atores_v3.png)
 
 |Versões|Responsável|
 |---|---|
