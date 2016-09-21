@@ -1,76 +1,80 @@
 #Plano de Gerência de Configuração
-##Introdução
-O Plano de Gerência de Configuração do CapGama apresenta todas as tarefas do Gerenciamento de Configuração e mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infra-estrutura utilizada nesse projeto.
+##1 Introdução
+O Plano de Gerência de Configuração do DeMans apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infraestrutura utilizada nesse projeto.
 
-###Definições, Acrônimos e Abreviações
+### 1.1 Definições, Acrônimos e Abreviações
 |Termo   |Significado                                                                             |
-|--------|----------------------------------------------------------------------------------------|                   |
-|RUP     |Rational Unified Process                                                                |
-|IDE     |Ambiente de Desenvolvimento Integrado                                                   |
-|GC      |Gerência de Configuração                                                                |
-|CCM     |Comitê para o Controle de Mudanças                                                      |                                                              
-|Baseline|Conjunto de itens de configuração que conseguiram um estado comprovado de estabilidade. |
+|--------|----------------------------------------------------------------------------------------|  
+|Baseline|Conjunto de itens de configuração que conseguiram um estado comprovado de estabilidade. |                 
+|GC      |Gerência de Configuração                                                                |                                                            
+|IDE     |Ambiente de Desenvolvimento Integrado (_Integrated Development Environment_)            | 
+|JSE     |Java Standard Edition                                                     |  
+|CR      |Solicitação de Mudança (_Change Request_)                                                |  
 
 
-##Gerenciamento da Configuração do Software
-2.1               Organização, Responsabidades e interfaces
-[Descreva quem será o responsável pela realização das várias atividades de Gerenciamento da Configuração descritas na Disciplina do Processo de Gerência de Configuração.]
+##2 Organização
 
-2.2              Ferramentas, Ambiente e Infra-estrutura
-[Descreva o ambiente computacional e as ferramentas de software que serão usadas no preenchimento das funções de Gerência de Configuração através do ciclo de vida do produto ou do projeto.
+###2.1 Identificação dos documentos
+Todos os artefatos produzidos devem manter o nome seguindo o titulo do artefato sem abreviação.
+Ex:`Plano de Gerência de Configuração`.
+Os únicos artefatos que podem ter abreviação são os `Casos de Uso`. Nesse caso o nome do artefato deverá ser: `UC<Número> - <Nome do caso de uso>`.
 
-Descreva as ferramentas e procedimentos requeridos usados para os itens de configuração de controle de versão gerados através do ciclo de vida do projeto ou do produto.
+###2.2 Localização dos Artefatos
+Todos os artefatos devem estar localizados nesta wiki e dentro de sua categoria. As categorias são:
+* Contexto: Artefatos que definam o contexto do Software.
+* Documentos de análise: Artefatos para análise que modelam o problema e definem o domínio.
+* Especificação de Caso de Uso: Artefatos de Especificações de caso de uso(UCXX).
+* Documentos de Projeto: Artefatos que modelam o problema e os padrões para as atividades de criação.
 
+###2.3 Versão dos Artefatos
+O versionamento dos artefatos será feito exclusivamente pelo próprio Serviço de Web Hosting Compartilhado Github, onde cada alteração deve ser feita direto no artefato na wiki. 
 
-Problemas relacionados com o ambiente de Gerência de configuração incluem:
+###2.4 Baseline do Projeto
 
-·         dados do tamanho do produto antecipados
+A baseline será gerada a cada fim de iteração do projeto, tendo assim um incremento no numero da versão do sistema `1.0`, no caso de atualizações e correções de erros em versões passadas, deve-se utilizar o código da versão anterior sendo que o digito após o "ponto" deve ser acrescido um `1.1`.
 
-·         distribuição do time do produto
+###2.5 Branches
+Essa seção determina as políticas de branchs utilizada no processo.
 
-·       localização física dos servidores e máquinas clientes]
+* Só poderá ser criadas branchs relacionadas a casos de usos à serem implementados ou para mudanças no sistema;
+* O nome da branch deve seguir o modelo `uc<número do caso de uso em dois digitos>_<nome do caso de uso>` ou `cr<número da _milestone_>_<número da issue>_<nome da _issue_>`.
+Obs.: Se o nome do caso de uso/mudanças no sistema conter espaços, estes devem ser substituídos por `underline` e todas as letras devem ser minúsculas.
+ 
 
-3.                  O Programa de Gerência de Configuração
-3.1               Configuração da Identificação
-3.1.1          Métodos de identificação
-[Descreve como artefatos do projeto ou do produto devem ser nomeados, marcados e numerados. O esquema de identificação precisa cobrir hardware, software de sistemas, produtos Commercial-Off-The-Shelf (COTS) e todos os artefatos de desenvolvimento da aplicação listados na estrutura de diretórios do produto; por exemplo, planos, modelos, componentes, softwares de teste, resultados e dados, executáveis, etc.]
+##3. Controle de Mudança
 
-3.1.2          Linhas de base do projeto
-[Linhas de base provêm um padrão oficial em que o trabalho subsequente é baseado e onde apenas mudanças autorizadas são feitas.
+###3.1 Milestones
+As solicitações de mudanças devem ser criadas através de _issues_ disponibilizadas neste repositório. Deve ser criada uma _milestone_ com o título `<CRXX>`, a descrição deve conter a informação de quais casos de uso essa _milestone_ irá afetar e deve haver uma data limite para conclusão.
 
-Descreva em que pontos durante o ciclo de vida do projeto as linhas de base devem ser estabelecidas. As linhas de base mais comuns podem estar no fim das fases de Concepção, Elaboração, Construção e fases de Transição. Linhas de base podem ser também geradas no fim das iterações dentro de cada fase ou até mais frequentemente..
+###3.2 Issues
+Após a criação da _milestone_, deve ser criado uma _issue_ para cada solicitação de alteração. Cada _issue_ deve ter um título simples que dite a mudança. Na descrição deve haver:
+* Data da Solicitação;
+* Data da Aprovação;
+* Quem aprovou a alteração;
+* Especificação da alteração. 
 
-Descreva quem autoriza uma linha de base e o que ela contém.]
+A _issue_ deve ser ligada a sua _milestone_. O uso da _milestone_ é para agrupar algumas solicitações em um pacote de alterações com prazo de entrega.
 
-3.2               Configuração e Mudança de Controle
-3.2.1          Processo de Requerimento por Mudanças e Aprovação
-[Descreva o processo em que problemas e mudanças são submetidas, revistas e descartadas.]
+##4. Commits
 
-3.2.2         Conselho de Controle de Mudanças (CCB)
-[Descreva os membros e os procedimentos para os processos de requerimentos de mudanças e aprovação a serem seguidos pelo CCB.]
+###4.1 Casos de uso
+Os nomes dos commits devem ser relevantes ao conteúdo inserido ou retirado do repositório. Devem ser inscritos em língua Inglesa e conteúdo significativo, suficiente para identificação do que e onde houve alteração de código.
+> Exemplo: ` git commit -m "Added first list of mailing lists in manage subscriptions"`
 
-3.3               Configuração do Status da Conta
-3.3.1          Mídia de Armazenamento do Projeto e Processo de Entrega
-[Descreva políticas de retenção e back-up, desastre e planos de recuperação. Descreva também como a mídia será guardada - online, offline, tipo da mídia e formato.
+###4.2 Solicitação de Mudanças
+Deve seguir o tópico 4.1 e no conteúdo do _commit_ e deve haver o código da _issue_ gerado pelo Github.
+> Exemplo: ` git commit -m "issue #X Added first list of mailing lists in manage subscriptions"`
 
-O processo de entrega deve descrever o que está nessa entrega, para quem será entregue e se há problemas conhecido e qualquer instrução de instalação.]
+##5. Ferramentas
+A tabela abaixo descreve as ferramentas que serão utilizadas no desenvolvimento do DeManS.
 
-3.3.2          Relatórios e Auditorias
-[Descreva o conteúdo, formato e propósito dos relatórios pedidos e configuração de auditorias.
-
-Relatórios são usados para acessar a "qualidade do produto" a qualquer hora do ciclo de vida do projeto ou produto. Relatando defeitos baseados em requerimentos de mudança podem ser úteis indicadores de qualidade e, desse modo, alertar gerência e desenvolvedores para áreas críticas do desenvolvimento. Defeitos são classificados geralmente por criticidade (alta, média e baixa) e podem ser reportados das seguintes bases:
-
-·        Ágeis (Relatórios baseados em tempo): Por quanto tempo os defeitos de vários tipos ficaram abertos? Qual é o "lag time" de quando um defeito é encontrado e quando ele é consertado?
-
-·         Distribuição (Relatórios baseados em contagem): Quantos defeitos há nas várias categorias por proprietário, prioritade e estado de conserto?
-
-·         Tendência (Relatórios baseados em tempo e contagem): Qual é o número acumulado de defeitos encontrados e consertados durante um tempo? Qual a razão de defeitos descobertos e consertados? Qual é o "quality gap" em termos de defeitos abertos versus fechados? Qual o tempo médio de resolução de defeitos?]
-
-4.                  Milestones
-[Identifique os milestones internos e do cliente relacionados com o esforço de gerência de configuração do projeto ou produto. Esta seção deve incluir detalhes de quando o plano deve ser atualizado.]
-
-5.                  Treinamento e Recursos
-[Descreva as ferramentas de software, pessoal e treinamento requerido para implementar e especificar as atividades da gerência de configuração.]
-
-6.                  Controle de Subcontratante e Vendedor de Software
-[Descreva como o desenvolvimento de software externo ao ambiente do projeto será incorporado..]
+|Ferramenta   |Descrição                                                                             |
+|-------------|--------------------------------------------------------------------------------------|  
+|Eclipse Neon | IDE utilizada para para desenvolver a aplicação                                      |
+|MySql 5.5    | Base de dados do sistema                                                             |
+|JSE 1.8      | Compilador Java                                                                      |
+|Maven        | Configuração de dependências do software                                             |
+|TomCat 7     | Servidor do software                                                                 |
+|Travis CI    | Integração Contínua                                                                  |
+|WhatsApp     | Comunicação da Equipe                                                                |
+|Google Drive | Armazenamento do material de apoio à equipe                                          |

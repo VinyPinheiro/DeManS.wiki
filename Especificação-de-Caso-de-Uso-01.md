@@ -1,26 +1,25 @@
-# Especificação de Caso de Uso
 ## UC01 - Cadastrar Membro
 
 ***
-### Descrição:
+###1. Descrição:
 Criar um perfil com o armazenamento de dados pessoais. 
 
-### Atores:
-CC
+###2. Atores:
+CC - Conselho Consultivo
 
-### Precondição:
+###3. Precondição:
 Não há
 
-### Pós-Condição:
-Abrir a tela de login.
+###4. Pós-Condição:
+Exibir mensagem [M4] e abrir a tela de login.
 
-### Regra de Negócio (Campos e Validação):
+###5. Regra de Negócio (Campos e Validação):
 
 | **Campo** | **Tipo** | **Obrigatoriedade[RN1]** | **Valor** |
 |---|---|---|---|
 |ID|Inteiro|Sim||
 |Nome|String (100 caracteres)|Sim|||
-|Data de nascimento|Date|Sim|Mascara: xx/xx/xxxxx|
+|Data de nascimento|Date|Sim|Mascara: dia/mês/ano|
 |Senha|Password (de 6 a 20 caracteres)|Sim||
 |Confirmação de senha|Password (de 6 a 20 caracteres)|Sim||
 |Cidade|String (50 caracteres) |Sim||
@@ -32,6 +31,7 @@ Abrir a tela de login.
 |Complemento|String (50 caracteres) |Não||
 |Telefone|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
 |Telefone dos pais|String (15 caracteres)|Sim|Máscara:(XX)XXXXX-XXXX ou (XX)XXXX-XXXX|
+|Email|String(50 caracteres)|Sim|xxxxxxx@xxxxx.xxx|
 |Grau|SelectBox|Não|Iniciático ou Demolay ou -----|
 |Situação|SelectBox|Sim|Demolay Ativo ou Sênior Demolay ou Demoley Irregular ou Demolay Inativo ou Maçom|
 
@@ -39,32 +39,47 @@ Abrir a tela de login.
 
 [RN3] A senha e a confirmação de senha devem ser iguais.
 
-### Fluxo Principal:
-* Preencher todos os campos obrigatórios;
+###6. Fluxo Principal:
+* CC acessa o sistema para se cadastrar;
+* CC clica no tópico de cadastro;
+* CC preenche todos os campos obrigatórios;
 * Clicar em enviar;
-* [M4]
+* Dados foram salvos no banco de dados;
+* [M4];
+* O sistema retorna a página de login;
+* O caso de uso é encerrado.
 
-### Fluxo Alternativo
-* Fluxo alternativo 1[FA1]:
+###7. Fluxos Alternativos 
+####7.1. Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
 * Clicar em enviar;
 * [M1].
 
-Fluxo alternativo 2[FA2]:
+####7.2. Fluxo alternativo 2[FA2]:
 * Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M2].
 
-Fluxo alternativo 3[FA3]:
+####7.3. Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
 * Preencher os demais campos corretamente;
 * Clicar em enviar;
 * [M3].
 
-###Mensagem: 
+####7.4. Fluxo alternativo 4[FA4]:
+* CC acessa o sistema para se cadastrar;
+* CC clica no tópico de cadastro;
+* CC preenche todos os campos obrigatórios;
+* Clicar em enviar;
+* Dados não foram salvos no banco de dados;
+* [M5].
+* O sistema retorna à pagina de login
+
+###8. Mensagem: 
 
 * [M1] Preencha os campos obrigatórios.
 * [M2] Senha muito fraca.
 * [M3] Senhas diferem.
-* [M4] Cadastro enviado para para aprovação
+* [M4] Cadastro enviado para aprovação.
+* [M5] Ocorreu um erro inesperado e seu cadastro não foi concluído. Tente novamente! 
