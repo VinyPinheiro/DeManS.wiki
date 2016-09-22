@@ -31,18 +31,28 @@ Não há
 
 ###7. Fluxo Alternativo
 ####7.1. Fluxo alternativo 1[FA1]:
-4.  CC clica em Recusar;
-5.  [M3];
-6.  Clica em Sim;
-7.  [M4];
-8.  O sistema recarrega a lista de cadastro pendentes;
-9.  CC clica em voltar para página inicial
-10. O caso de uso é encerrado.
+4..  CC clica em Recusar;
+
+
+5..  [M3];
+
+6..  Clica em Sim;
+
+7..  [M4];
+
+8..  O sistema recarrega a lista de cadastro pendentes;
+
+9..  CC clica em voltar para página inicial
+
+10.. O caso de uso é encerrado.
 
 ####7.1. Fluxo alternativo 2[FA2]:
-8.  O sistema recarrega a lista de cadastro pendentes;
-9.  Caso de Uso se inicia do passo 3
-10. O caso de uso é encerrado.
+
+8..  O sistema recarrega a lista de cadastro pendentes;
+
+9..  Caso de Uso se inicia do passo 3
+
+10.. O caso de uso é encerrado.
 
 ###8. Mensagem: 
 
