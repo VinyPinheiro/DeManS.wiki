@@ -52,12 +52,14 @@ Exibir mensagem [M4] e abrir a tela de login.
 ###7. Fluxos Alternativos 
 ####7.1. Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
+
 4.. Clicar em enviar;
 
 5.. [M1].
 
 ####7.2. Fluxo alternativo 2[FA2]:
 * Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
+
 3.. Preencher os demais campos corretamente;
 
 4.. Clicar em enviar;
@@ -66,6 +68,7 @@ Exibir mensagem [M4] e abrir a tela de login.
 
 ####7.3. Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
+
 3.. Preencher os demais campos corretamente;
 
 4.. Clicar em enviar;
