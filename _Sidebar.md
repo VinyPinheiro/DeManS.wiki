@@ -15,6 +15,8 @@
 * [UC02 - Efetuar Login](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-02)
 * [UC03 - Editar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-03)
 * [UC11 - Aprovar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-11)
+* [UC16 - Visualizar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-16)
+* [UC21 - Administrar Nominata](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-21)
 
 ###Documentos de Projeto
 * [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contrato-de-Opera%C3%A7%C3%A3o)
