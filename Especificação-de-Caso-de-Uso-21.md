@@ -3,7 +3,7 @@
 
 ***
 ###1. Descrição:
-Apresentar os dados de um membro.
+Registrar o cargo de cada membro do capítulo na gestão.
 
 ###2. Atores:
 MC
