@@ -19,7 +19,7 @@ Não há
 | **Campo** | **Tipo** | **Obrigatoriedade[RN1]** | **Valor** |
 |---|---|---|---|
 |Parte do nome|String    |Não||
-|ID           |Int       |Não||
+|ID           |Inteiro   |Não||
 
 [RN2] O ID não pode conter número negativo ou igual a 0.
 
