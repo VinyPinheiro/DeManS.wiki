@@ -32,8 +32,11 @@ Os dados do membro serão alterados no sistema.
 ###6.2. Fluxo Alternativo 1[FA2]:
 
 6.. O Escrivão clica em "Cancelar" suas modificações;
+
 7.. [M3];
+
 8.. O sistema retorna a página inicial do sistema;
+
 9.. O caso de uso é encerrado.
 
 ##7. Mensagem:
