@@ -32,8 +32,9 @@ Não há
 2. MC clica em `Nominata`;
 3. MC Seleciona a opção que deseja [FA1][FA2]
 4. MC clica em salvar.
-5. [M1]
-6. O caso de uso se encerra.	
+5. Salva os dados no banco de dados
+6. [M1]
+7. O caso de uso se encerra.	
 
 ###7. Fluxos Alternativos
 ####7.1. Fluxo alternativo 1[FA1]
