@@ -36,25 +36,37 @@ Não há
 6. O caso de uso se encerra.	
 
 ###7. Fluxos Alternativos
-####7.1. Fluxo alternativo 1[FA1](Cadastrar Nova):
+####7.1. Fluxo alternativo 1[FA1]
+* Cadastrar:
+
 3.1. O sistema abre uma nova ata com todos os cargos em branco e com data para o semestre subsequente[RN2]
+
 3.2. MC seleciona os cargos de cada membro
 
-####7.2. Fluxo alternativo 2[FA2](Alterar):
+####7.2. Fluxo alternativo 2[FA2] 
+* Alterar:
+
 3.1. O sistema abre uma nova ata com todos os cargos já preenchidos[RN2]
+
 3.2. MC atualiza os cargos dos membros que desejar
 
 ####7.3. Fluxo alternativo 3[FA3]:
 * Não preencher um dos cargos obrigatórios
-4. MC clica em salvar.
-5. [M2]
-6. O caso de uso reinicia do passo 3.1
+
+4.. MC clica em salvar.
+
+5.. [M2]
+
+6.. O caso de uso reinicia do passo 3.1
 
 ####7.4. Fluxo alternativo 4[FA4]:
 * O mesmo membro estiver em mais de um cargo
-4. MC clica em salvar.
-5. [M3]
-6. O caso de uso reinicia do passo 3.1
+
+4.. MC clica em salvar.
+
+5.. [M3]
+
+6.. O caso de uso reinicia do passo 3.1
 
 ###8. Mensagem: 
 
