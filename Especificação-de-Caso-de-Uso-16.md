@@ -46,18 +46,21 @@ Não há
 
 ####7.2. Fluxo alternativo 2[FA2]:
 * Não encontrar nenhuma correspondência;
+
 3. Clicar em Pesquisar;
 4. [M1].
 5. O caso reinicia do passo 2
 
 ####7.3. Fluxo alternativo 3[FA3]:
 * Não preencher nenhum dos campos de pesquisa[RN04];
+
 3. Clicar em Pesquisar;
 4. [M2].
 5. O caso reinicia do passo 2
 
 ####7.4. Fluxo alternativo 4[FA4]:
 * Preencher ID inválido[RN02];
+
 2. CC preenche o campo ´ID´
 3. CC clica em Pesquisar;
 4. [M3].
@@ -66,6 +69,7 @@ Não há
 
 ####7.5. Fluxo alternativo 5[FA5]:
 * Preencher `Parte do nome` com menos que 3 caracteres[RN3];
+
 3. Clicar em Pesquisar;
 4. [M4].
 5. O caso reinicia do passo 2
