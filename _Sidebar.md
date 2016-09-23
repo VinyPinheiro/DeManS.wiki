@@ -20,7 +20,7 @@
 * [UC22 - Visualizar Nominata](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-22)
 
 ###Documentos de Projeto
-* [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contrato-de-Opera%C3%A7%C3%A3o)
+* [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
 * [Plano de Gerência e Configuração](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
