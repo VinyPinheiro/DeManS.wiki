@@ -10,21 +10,21 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 ### 2.1 Atividades da iteração
 
-* **Especificação de caso de uso Administrar Ata**
+* **Especificação de caso de uso Aprovar Membro**
 
-* **Especificação de caso de uso Administrar Frequência**
+* **Especificação de caso de uso Visualizar Membro**
 
-* **Especificação de caso de uso Administrar Fluxo de Caixa**
+* **Especificação de caso de uso Administrar Nominata**
 
-* **Especificação de caso de uso Administrar Administrar Arquivos de Instrução e Trabalhos Ritualísticos**
+* **Especificação de caso de uso Visualizar Nominata**
 
-* [**Implementação do caso de uso Administrar Ata**](https://github.com/VinyPinheiro/DeManS)
+* [**Implementação do caso de uso Aprovar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-11)
 
-* [**Implementação do caso de uso Administrar Frequência**](https://github.com/VinyPinheiro/DeManS)
+* [**Implementação do caso de uso Visualizar Membro**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-16)
 
-* [**Implementação do caso de uso Administrar Fluxo de Caixa**](https://github.com/VinyPinheiro/DeManS)
+* [**Implementação do caso de uso Administrar Nominata**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-21)
 
-* [**Implementação do caso de uso Administrar Arquivos de Instrução e Trabalhos Ritualísticos**](https://github.com/VinyPinheiro/DeManS)
+* [**Implementação do caso de uso Visualizar Nominata**](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-22)
 
 ## 2. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
@@ -39,13 +39,13 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 
 ## 3. Casos de Uso
 
-* **Administrar Ata**
+* **Aprovar Membro**
 
-* **Administrar Frequência**
+* **Visualizar Membro**
 
-* **Administrar Fluxo de Caixa**
+* **Administrar Nominata**
 
-* **Administrar Arquivos de Instrução e Trabalhos Ritualísticos**
+* **Visualizar Nominata**
 
 ## 4. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:

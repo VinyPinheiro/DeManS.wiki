@@ -40,41 +40,49 @@ Exibir mensagem [M4] e abrir a tela de login.
 [RN3] A senha e a confirmação de senha devem ser iguais.
 
 ###6. Fluxo Principal:
-* CC acessa o sistema para se cadastrar;
-* CC clica no tópico de cadastro;
-* CC preenche todos os campos obrigatórios;
-* Clicar em enviar;
-* Dados foram salvos no banco de dados;
-* [M4];
-* O sistema retorna a página de login;
-* O caso de uso é encerrado.
+1. CC acessa o sistema para se cadastrar;
+2. CC clica no tópico de cadastro;
+3. CC preenche todos os campos obrigatórios;
+4. Clicar em enviar;
+5. Dados foram salvos no banco de dados;
+6. [M4];
+7. O sistema retorna a página de login;
+8. O caso de uso é encerrado.
 
 ###7. Fluxos Alternativos 
 ####7.1. Fluxo alternativo 1[FA1]:
 * Não preencher algum campo obrigatório[RN1];
-* Clicar em enviar;
-* [M1].
+
+4.. Clicar em enviar;
+
+5.. [M1].
 
 ####7.2. Fluxo alternativo 2[FA2]:
 * Preencher o campo “Senha” sem obedecer o mínimo de segurança[RN2];
-* Preencher os demais campos corretamente;
-* Clicar em enviar;
-* [M2].
+
+3.. Preencher os demais campos corretamente;
+
+4.. Clicar em enviar;
+
+5.. [M2].
 
 ####7.3. Fluxo alternativo 3[FA3]:
 * Preencher o campo “Senha” com uma senha diferente do campo “Confirmação de senha”[RN3];
-* Preencher os demais campos corretamente;
-* Clicar em enviar;
-* [M3].
+
+3.. Preencher os demais campos corretamente;
+
+4.. Clicar em enviar;
+
+5.. [M3].
 
 ####7.4. Fluxo alternativo 4[FA4]:
-* CC acessa o sistema para se cadastrar;
-* CC clica no tópico de cadastro;
-* CC preenche todos os campos obrigatórios;
-* Clicar em enviar;
-* Dados não foram salvos no banco de dados;
-* [M5].
-* O sistema retorna à pagina de login
+1. CC acessa o sistema para se cadastrar;
+2. CC clica no tópico de cadastro;
+3. CC preenche todos os campos obrigatórios;
+4. Clicar em enviar;
+5. Dados não foram salvos no banco de dados;
+6. [M5].
+7. O sistema retorna à pagina de login
 
 ###8. Mensagem: 
 
