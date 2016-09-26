@@ -1,4 +1,4 @@
-#Planejamento de Iteração
+![Planejamento de Iteração](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_planejamentoIteracao.PNG)
 
 | Iterações     | Data Inicial  | Data Final  | Duração     |
 | ------------- |:-------------:| -----------:| -----------:|
