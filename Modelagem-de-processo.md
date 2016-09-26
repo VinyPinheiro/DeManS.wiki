@@ -1,3 +1,5 @@
+![Modelagem de Processos](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_modelagemProcesso.PNG)
+
 #1. Introdução
 
 Esse documento tem como objetivo mostrar os processos envolvidos atualmente dentro do capítulo DeMoley. 
