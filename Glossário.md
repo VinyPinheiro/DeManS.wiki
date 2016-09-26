@@ -1,4 +1,4 @@
-![Glossário](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_diagramaSequencia.PNG)
+![Glossário](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_glossario.PNG)
 
 **Índice**
 
