@@ -1,3 +1,5 @@
+![Modelo de Domínio](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_modeloDominio.PNG)
+
 #Versão 3
 
 ![Modelo de domínio](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/dominio_v3.png)
