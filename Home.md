@@ -1,14 +1,13 @@
 #DeMans
 
-![Logo DeMolay](https://github.com/VinyPinheiro/CapGama/blob/master/images/Logo-Final.png)
+![Logo DeMolay](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/Logo-Final.png)
 
-###Integrantes:
+##Integrantes:
 * Iolane Andrade
 * Lucas Brilhante
 * Vinícius Carvalho
 * Vinícius Pinheiro
 
-
 ##Descrição do Sistema
-
+Sistema de Gerenciamento de Capítulo da Ordem Demolay que cobrirá o cadastramento de membros, administração de documentos, controle financeiro, etc.
 
