@@ -1,4 +1,4 @@
-#Plano de Medições
+![Plano de Medições](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_planoMedicoes.PNG)
 
 #1. Introdução
 
