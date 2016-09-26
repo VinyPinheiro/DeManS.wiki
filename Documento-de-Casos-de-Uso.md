@@ -1,4 +1,4 @@
-![diagrama de atores](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/DocumentoCasoUso.PNG)
+![Documento de Caso de Uso](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_documentoCasoUso.PNG)
 
 Este documento tem como objetivo fornecer uma diagramação do sistema DeMans, abrangendo casos de uso com envolvimentos dos atores do sistema. As informações contidas neste documento visam estabelecer subsídios para a modelagem do sistema, incluindo desde a definição de requisitos ao desenvolvimento propriamente dito. Os detalhes de como o DeMans satisfará essas necessidades são descritos neste caso de uso e nas futuras especificações suplementares.
 
