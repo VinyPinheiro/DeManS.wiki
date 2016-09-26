@@ -1,4 +1,5 @@
-#Plano de Gerência de Configuração
+![Plano de Gerência de Configuração](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_planoGerenciaConfiguracao.PNG)
+
 ##1 Introdução
 O Plano de Gerência de Configuração do DeMans apresenta todas as tarefas do Gerenciamento de Configuração e Mudanças no projeto, para garantir a sua integridade e o mantendo o domínio das mudanças ocorridas durante o desenvolvimento. Nesse documento detalha-se toda a infraestrutura utilizada nesse projeto.
 
