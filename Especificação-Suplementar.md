@@ -40,4 +40,5 @@ O sistema estará disponível 24 horas por dia, 7 dias por semana.
 A utilização do software está restrita ao Capitulo Gama, não sendo garantida a sua operacionalidade para qualquer outro fim.
 
 <h2>10. Padrões Aplicáveis</h2>
+<strong>((EM ANDAMENTO))</strong>
 </div>
