@@ -13,9 +13,11 @@ Outros requisitos, como restrições de design.
 O sistema DeManS visa facilitar as atividades do Capítulo Gama da ordem DeMolay, onde serão gerenciados os membros, as atividades ritualísticas e o controle do caixa. Para mais detalhes a respeito do escopo, vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>
 
 <h2>4. Definições, Acrônimos e Abreviações</h2>
-* Vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>
+<ul>
+<li>Vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a></li>
 <br />
-* Vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio">Glossário</a>.
+<li>Vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio">Glossário</a>.</li>
+</ul>
 
 <h2>5. Funcionalidade</h2>
 Os requisitos funcionais são capturados através dos casos de uso definidos. 
