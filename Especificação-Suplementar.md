@@ -30,7 +30,7 @@ O sistema terá ícones intuitivos que direcionem o uso do sistema pelo usuário
 <h2>7.1. Requisito de Usabilidade Um</h2>
 O sistema DeMans exigirá do usuário que ele saiba utilizar um navegador da Web.
 
-<h2>8. Confiabilidade</2>
+<h2>8. Confiabilidade</h2>
 As informações apresentadas pelo sistema ao usuário devem condizer com a realidade do que foi registrado no banco de dados, pois o DeMans visa trabalhar com dados relativos as atividades do Capitulo Gama da Ordem DeMolay, inclusive o fluxo de caixa.
 
 <h2>8.1. Requisito de Confiabilidade Um</h2>
