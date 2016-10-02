@@ -1,4 +1,5 @@
-<div align="justify">##1. Introdução
+<div align="justify">
+<h2>1. Introdução</h2>
 O documento de especificação suplementar é utilizado para documentar requisitos do sistema que não são diretamente mapeados em casos de uso. Geralmente estes requisitos são requisitos não funcionais, requisitos de ambiente, requisitos de compatibilidade e etc.
 Este documento possui o busca descrever os requisitos não funcionais do sistema DeManS, de modo que esses possam ser levados em conta no desenvolvimento deste, buscando garantir assim que o sistema atenda à todas as necessidades do usuário.
 
