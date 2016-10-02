@@ -9,6 +9,7 @@
 * [Modelagem de Processo](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 * [Modelo de Domínio](https://github.com/VinyPinheiro/DeManS/wiki/Modelo-de-dom%C3%ADnio)
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
+* [Especificação Suplementar](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### Especificação de Caso de Uso
 * [UC01 - Cadastrar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
