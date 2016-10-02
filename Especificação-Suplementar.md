@@ -10,10 +10,10 @@ Atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilid
 Outros requisitos, como restrições de design.
 
 <h2>3. Escopo</h2>
-O sistema DeManS visa facilitar as atividades do Capítulo Gama da ordem DeMolay, onde serão gerenciados os membros, as atividades ritualísticas e o controle do caixa. Para mais detalhes a respeito do escopo, vide [[Documento de Visão]] (https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o).
+O sistema DeManS visa facilitar as atividades do Capítulo Gama da ordem DeMolay, onde serão gerenciados os membros, as atividades ritualísticas e o controle do caixa. Para mais detalhes a respeito do escopo, vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>
 
 <h2>4. Definições, Acrônimos e Abreviações</h2>
-[[Vide Documento de Visão]] (https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o);
+Vide <a href="https://github.com/VinyPinheiro/DeManS/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>
 Vide Glossário.
 
 <h2>5. Funcionalidade</h2>
