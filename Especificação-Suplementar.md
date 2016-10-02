@@ -17,7 +17,9 @@ Vide Glossário.
 
 ##5. Funcionalidade
 <div align="justify">Os requisitos funcionais são capturados através dos casos de uso definidos. 
-**((EM ANDAMENTO...))**</div>
+
+**((EM ANDAMENTO...))**
+</div>
 
 ##6. Usabilidade
 <div align="justify">Facilidade de uso;
