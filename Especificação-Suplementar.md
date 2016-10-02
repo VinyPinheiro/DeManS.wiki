@@ -19,7 +19,7 @@ Vide Glossário.
 <h2>5. Funcionalidade</h2>
 Os requisitos funcionais são capturados através dos casos de uso definidos. 
 <br />
-**((EM ANDAMENTO...))**
+<strong>((EM ANDAMENTO...))</strong>
 
 <h2>6. Usabilidade</h2>
 Facilidade de uso;
