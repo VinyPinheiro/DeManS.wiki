@@ -23,6 +23,7 @@
 ###Documentos de Projeto
 * [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
+* [Diagrama de Classe](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-classe)
 * [Plano de Gerência e Configuração](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
 ###Documentos de Gerenciamento
