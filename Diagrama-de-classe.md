@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/diagrama_classe_v1.png)

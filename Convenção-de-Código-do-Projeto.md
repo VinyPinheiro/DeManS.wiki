@@ -1,3 +1,5 @@
+![Convenção de Código do Projeto](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_convencaoCodigoProjeto.PNG)
+
 **Índice**
 
 1. [Nome de Arquivos](https://github.com/VinyPinheiro/DeManS/wiki/Convenção-de-Código-do-Projeto#1-nome-dos-arquivos)

@@ -1,3 +1,5 @@
+![Plano de Teste](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_planoTeste.PNG)
+
 # 1. Objetivos
 
 Esta secção descreve o plano de teste do software DeMolay Mangement System. Os objetivos do plano de teste são:

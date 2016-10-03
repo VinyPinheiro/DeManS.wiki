@@ -1,3 +1,5 @@
+![Documento de Visão](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_documentoVisao.PNG)
+
 #1 Introdução
 
 O documento de visão, tem como principal função, obter um entendimento geral e objetivo do projeto em conjunto com ao Capítulo DeMolay do Gama/DF, analisando as necessidades de todos os envolvidos. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades. Os detalhes de como o sistema satisfaz essas necessidades são descritos no caso de uso e nas especificações suplementares.	

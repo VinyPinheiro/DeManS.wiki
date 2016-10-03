@@ -1,4 +1,4 @@
-#Plano de Medições
+![Plano de Medições](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/cabecalho_planoMedicoes.PNG)
 
 #1. Introdução
 
@@ -27,7 +27,7 @@ Para escolher as métricas do contexto do DeMans foi feito um plano GQM, afim de
 
 ## 2.1. Matriz de Rastreabilidade
 
-![Matriz de Rastreabilidade Top-Down](https://github.com/VinyPinheiro/CapGama/blob/planoMedicoes/images/matrizRastreabilidade_topDown.png)
+![Matriz de Rastreabilidade Top-Down](https://raw.githubusercontent.com/wiki/VinyPinheiro/CapGama/images/matrizRastreabilidade_topDown.png)
 
 Baseado na visão Top-Down de objetivos, questões e métricas, para conseguir atingir o caminho para a definição e interpretação, uma matriz de rastreabilidade vertical e horizontal foi criada. 
 Os objetivos são os primeiros elementos da matriz representados pela letra "O" em maiúsculo, as questões definidas são os segundos elementos da matriz representados pela letra "Q" em maiúsculo, e as métricas são os terceiros e últimos elementos representados pela letra "M" em maiúsculo.

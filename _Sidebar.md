@@ -9,6 +9,7 @@
 * [Modelagem de Processo](https://github.com/VinyPinheiro/DeManS/wiki/Modelagem-de-processo)
 * [Modelo de Domínio](https://github.com/VinyPinheiro/DeManS/wiki/Modelo-de-dom%C3%ADnio)
 * [Planejamento de Iteração](https://github.com/VinyPinheiro/CapGama/wiki/Planejamento-de-Itera%C3%A7%C3%A3o)
+* [Especificação Suplementar](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### Especificação de Caso de Uso
 * [UC01 - Cadastrar Membro](https://github.com/VinyPinheiro/DeManS/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-01)
@@ -22,6 +23,7 @@
 ###Documentos de Projeto
 * [Contrato de Operação](https://github.com/VinyPinheiro/DeManS/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 * [Convenção de Código do Projeto](https://github.com/VinyPinheiro/DeManS/wiki/Conven%C3%A7%C3%A3o-de-C%C3%B3digo-do-Projeto)
+* [Diagrama de Classe](https://github.com/VinyPinheiro/DeManS/wiki/Diagrama-de-classe)
 * [Plano de Gerência e Configuração](https://github.com/VinyPinheiro/DeManS/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
 
 ###Documentos de Gerenciamento
