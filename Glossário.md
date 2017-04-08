@@ -6,7 +6,7 @@
 2. [Órgãos Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio#%C3%93rg%C3%A3os-demolay)
 3. [Cargos no Capítulo Demolay](https://github.com/VinyPinheiro/DeManS/wiki/Gloss%C3%A1rio#cargos-no-cap%C3%ADtulo)
 
-#Ordem DeMolay
+# Ordem DeMolay
 |#|Termo|Significado|
 |---|---|---|
 ||Administrar|Criar, editar e excluir|
@@ -23,7 +23,7 @@
 
 
 
-##Órgãos Demolay
+## Órgãos Demolay
 |Sigla|Termo|Significado|
 |---|---|---|
 ||Capítulo|Local onde os membros se reunem para suas reuniões. É chamado de capítulo, pois entende-se que a DeMolay seria como um livro e cada núcleo seria um capítulo desse livro, ou seja, todos somos importantes e fazemos parte da história.|
